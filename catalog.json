@@ -1,0 +1,3427 @@
+{
+  "catalog_url": "https://www.cloudflare.com/products/",
+  "directory_url": "https://developers.cloudflare.com/directory/",
+  "reviewed": "2026-12-09",
+  "products": [
+    {
+      "slug": "browser-run",
+      "name": "Browser Run",
+      "purpose": "Managed headless browsers for browser automation.",
+      "url": "https://www.cloudflare.com/products/browser-run/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Browserbase",
+          "url": "https://www.browserbase.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Hosted Playwright and CDP sessions with session inspection."
+        },
+        {
+          "name": "Browserless",
+          "url": "https://www.browserless.io/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed or self-hosted Chromium with Puppeteer and Playwright support."
+        },
+        {
+          "name": "Steel",
+          "url": "https://steel.dev/",
+          "score": 8,
+          "partial": false,
+          "note": "Hosted browser sessions and an open-source deployment option."
+        },
+        {
+          "name": "Bright Data Browser API",
+          "url": "https://brightdata.com/products/scraping-browser",
+          "score": 8,
+          "partial": false,
+          "note": "Managed browser sessions for high-volume data collection."
+        },
+        {
+          "name": "Apify",
+          "url": "https://apify.com/",
+          "score": 7,
+          "partial": true,
+          "note": "Runs Playwright in Actors, with an Actor deployment model in place of a browser binding."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "pages",
+      "name": "Cloudflare Pages",
+      "purpose": "Git-driven frontend deployment with previews and optional server functions.",
+      "url": "https://www.cloudflare.com/products/pages/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Netlify",
+          "url": "https://www.netlify.com/platform/",
+          "score": 9,
+          "partial": false,
+          "note": "Git deploys, previews and serverless functions across several frameworks."
+        },
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/docs",
+          "score": 9,
+          "partial": false,
+          "note": "Preview environments and strong Next.js integration."
+        },
+        {
+          "name": "AWS Amplify Hosting",
+          "url": "https://aws.amazon.com/amplify/hosting/",
+          "score": 8,
+          "partial": false,
+          "note": "Git-based hosting and previews for teams already on AWS."
+        },
+        {
+          "name": "Render Static Sites",
+          "url": "https://render.com/docs/static-sites",
+          "score": 8,
+          "partial": false,
+          "note": "Git-built static hosting with backend services deployable separately."
+        },
+        {
+          "name": "GitHub Pages",
+          "url": "https://pages.github.com/",
+          "score": 7,
+          "partial": true,
+          "note": "Straightforward static publishing. Dynamic server code needs another host."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "containers",
+      "name": "Containers",
+      "purpose": "Managed deployment and scaling for containerized services.",
+      "url": "https://www.cloudflare.com/products/containers/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Google Cloud Run",
+          "url": "https://cloud.google.com/run",
+          "score": 9,
+          "partial": false,
+          "note": "Managed container services and jobs with scale-to-zero."
+        },
+        {
+          "name": "Fly.io Machines",
+          "url": "https://fly.io/docs/machines/",
+          "score": 9,
+          "partial": false,
+          "note": "Container images on regional microVMs with placement control."
+        },
+        {
+          "name": "AWS ECS on Fargate",
+          "url": "https://aws.amazon.com/fargate/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed container compute with AWS networking and orchestration setup."
+        },
+        {
+          "name": "Azure Container Apps",
+          "url": "https://azure.microsoft.com/en-us/products/container-apps",
+          "score": 8,
+          "partial": false,
+          "note": "Managed scaling, revisions and container jobs."
+        },
+        {
+          "name": "Northflank",
+          "url": "https://northflank.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Container deployment, jobs and managed add-ons in one platform."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "durable-objects",
+      "name": "Durable Objects",
+      "purpose": "Stateful compute keyed by object identity, with serialized access and durable state.",
+      "url": "https://www.cloudflare.com/products/durable-objects/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Restate",
+          "url": "https://docs.restate.dev/",
+          "score": 9,
+          "partial": false,
+          "note": "Durable virtual objects and keyed execution. State and deployment APIs differ."
+        },
+        {
+          "name": "Rivet Actors",
+          "url": "https://rivet.dev/",
+          "score": 8,
+          "partial": false,
+          "note": "Stateful actors suited to realtime and long-lived sessions."
+        },
+        {
+          "name": "Microsoft Orleans",
+          "url": "https://learn.microsoft.com/en-us/dotnet/orleans/overview",
+          "score": 8,
+          "partial": false,
+          "note": "Virtual actors with pluggable persistence. Operate a .NET cluster or choose a host."
+        },
+        {
+          "name": "Akka",
+          "url": "https://akka.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Stateful entity and actor primitives with persistence. Requires an Akka application."
+        },
+        {
+          "name": "Dapr Actors",
+          "url": "https://docs.dapr.io/developing-applications/building-blocks/actors/actors-overview/",
+          "score": 7,
+          "partial": true,
+          "note": "Keyed, turn-based actors. Bring a state store and run the Dapr runtime."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "email-service",
+      "name": "Email Service",
+      "purpose": "Transactional email with programmatic sending and inbound processing.",
+      "url": "https://www.cloudflare.com/products/email-service/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Postmark",
+          "url": "https://postmarkapp.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Transactional sending and inbound email parsing with webhooks."
+        },
+        {
+          "name": "Resend",
+          "url": "https://resend.com/docs",
+          "score": 9,
+          "partial": false,
+          "note": "Developer-oriented sending APIs and inbound email events."
+        },
+        {
+          "name": "Mailgun",
+          "url": "https://www.mailgun.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Sending APIs and inbound routing rules."
+        },
+        {
+          "name": "Twilio SendGrid",
+          "url": "https://www.twilio.com/en-us/sendgrid/email-api",
+          "score": 8,
+          "partial": false,
+          "note": "Transactional sending with Inbound Parse for receiving."
+        },
+        {
+          "name": "Amazon SES",
+          "url": "https://aws.amazon.com/ses/",
+          "score": 8,
+          "partial": false,
+          "note": "AWS sending and supported-region receiving with composable receipt actions."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "sandboxes",
+      "name": "Sandboxes",
+      "purpose": "Disposable isolated compute for running untrusted or generated code.",
+      "url": "https://www.cloudflare.com/products/sandboxes/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "E2B",
+          "url": "https://e2b.dev/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed microVM sandboxes with SDKs for code and filesystem access."
+        },
+        {
+          "name": "Modal Sandboxes",
+          "url": "https://modal.com/docs/guide/sandboxes",
+          "score": 9,
+          "partial": false,
+          "note": "Programmable isolated execution with image and compute controls."
+        },
+        {
+          "name": "Daytona",
+          "url": "https://www.daytona.io/",
+          "score": 8,
+          "partial": false,
+          "note": "API-provisioned workspaces with filesystem and process control."
+        },
+        {
+          "name": "Vercel Sandbox",
+          "url": "https://vercel.com/docs/vercel-sandbox",
+          "score": 8,
+          "partial": false,
+          "note": "On-demand microVM execution with a developer-facing SDK."
+        },
+        {
+          "name": "Northflank Sandboxes",
+          "url": "https://northflank.com/docs/v1/application/sandboxes/quickstart",
+          "score": 8,
+          "partial": false,
+          "note": "Programmable isolated workloads with a broader deployment platform."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "workers",
+      "name": "Workers",
+      "purpose": "Serverless request handlers deployed at or near the network edge.",
+      "url": "https://www.cloudflare.com/products/workers/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Deno Deploy",
+          "url": "https://deno.com/deploy",
+          "score": 9,
+          "partial": false,
+          "note": "Managed JavaScript and TypeScript deployment with web-standard APIs."
+        },
+        {
+          "name": "Fastly Compute",
+          "url": "https://www.fastly.com/products/edge-compute",
+          "score": 9,
+          "partial": false,
+          "note": "Request-driven edge execution based on WebAssembly."
+        },
+        {
+          "name": "Netlify Edge Functions",
+          "url": "https://docs.netlify.com/build/edge-functions/overview/",
+          "score": 8,
+          "partial": false,
+          "note": "Deno-based edge request handlers integrated into Netlify deploys."
+        },
+        {
+          "name": "Akamai EdgeWorkers",
+          "url": "https://techdocs.akamai.com/edgeworkers/docs/welcome-to-edgeworkers",
+          "score": 8,
+          "partial": false,
+          "note": "JavaScript request handling integrated with Akamai delivery."
+        },
+        {
+          "name": "AWS Lambda@Edge",
+          "url": "https://aws.amazon.com/lambda/edge/",
+          "score": 7,
+          "partial": true,
+          "note": "CloudFront event handlers. Deployment and supported runtimes differ."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "workers-for-platforms",
+      "name": "Workers for Platforms",
+      "purpose": "A platform API for deploying and isolating code supplied by customers.",
+      "url": "https://www.cloudflare.com/products/workers-for-platforms/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Deno Deploy",
+          "url": "https://deno.com/deploy",
+          "score": 8,
+          "partial": true,
+          "note": "Managed JavaScript hosting that a platform can provision. Build tenant routing and limits."
+        },
+        {
+          "name": "Vercel for Platforms",
+          "url": "https://vercel.com/platforms",
+          "score": 8,
+          "partial": true,
+          "note": "Multi-tenant hosting and domain automation. Validate whether isolation matches the code ingestion model."
+        },
+        {
+          "name": "Extism",
+          "url": "https://extism.org/",
+          "score": 7,
+          "partial": true,
+          "note": "Embed isolated WebAssembly plugins. Build hosting, quotas and customer deploys."
+        },
+        {
+          "name": "E2B",
+          "url": "https://e2b.dev/",
+          "score": 7,
+          "partial": true,
+          "note": "Provision isolated customer code execution. Add persistent request routing."
+        },
+        {
+          "name": "Fly.io Machines",
+          "url": "https://fly.io/docs/machines/",
+          "score": 7,
+          "partial": true,
+          "note": "API-provisioned per-tenant microVMs. Build dispatch and handle image lifecycle."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "workers-observability",
+      "name": "Workers Observability",
+      "purpose": "Logs, traces and metrics for applications and serverless workloads.",
+      "url": "https://www.cloudflare.com/products/workers-observability/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Honeycomb",
+          "url": "https://www.honeycomb.io/",
+          "score": 9,
+          "partial": false,
+          "note": "OpenTelemetry-based tracing and high-cardinality exploration."
+        },
+        {
+          "name": "Datadog Serverless Monitoring",
+          "url": "https://www.datadoghq.com/product/serverless-monitoring/",
+          "score": 9,
+          "partial": false,
+          "note": "Unified serverless telemetry for supported runtimes."
+        },
+        {
+          "name": "Grafana Cloud",
+          "url": "https://grafana.com/products/cloud/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed metrics, logs and traces with OpenTelemetry ingestion."
+        },
+        {
+          "name": "Axiom",
+          "url": "https://axiom.co/",
+          "score": 8,
+          "partial": false,
+          "note": "Event and log analytics with high-cardinality queries."
+        },
+        {
+          "name": "New Relic",
+          "url": "https://newrelic.com/info/observability-platform",
+          "score": 8,
+          "partial": false,
+          "note": "Application telemetry and distributed tracing across supported platforms."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "workflows",
+      "name": "Workflows",
+      "purpose": "Durable multi-step execution with persisted state, retries and recovery.",
+      "url": "https://www.cloudflare.com/products/workflows/",
+      "category": "compute",
+      "alternatives": [
+        {
+          "name": "Temporal",
+          "url": "https://temporal.io/",
+          "score": 9,
+          "partial": false,
+          "note": "Durable workflows with replay, timers and multi-language SDKs."
+        },
+        {
+          "name": "Inngest",
+          "url": "https://www.inngest.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Event-driven durable functions with retries and concurrency controls."
+        },
+        {
+          "name": "Trigger.dev",
+          "url": "https://trigger.dev/",
+          "score": 8,
+          "partial": false,
+          "note": "TypeScript tasks with retries, scheduling and run visibility."
+        },
+        {
+          "name": "AWS Step Functions",
+          "url": "https://aws.amazon.com/step-functions/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed state machines with deep AWS service integration."
+        },
+        {
+          "name": "Google Cloud Workflows",
+          "url": "https://cloud.google.com/workflows",
+          "score": 8,
+          "partial": false,
+          "note": "Declarative service orchestration with connectors and retry policies."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "artifacts",
+      "name": "Artifacts",
+      "purpose": "API-managed, Git-compatible repositories for versioned files and artifacts.",
+      "url": "https://www.cloudflare.com/products/artifacts/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "GitHub Repositories",
+          "url": "https://docs.github.com/en/rest/repos",
+          "score": 9,
+          "partial": false,
+          "note": "API-managed Git repositories with templates and permission controls."
+        },
+        {
+          "name": "GitLab Repositories",
+          "url": "https://docs.gitlab.com/api/projects/",
+          "score": 9,
+          "partial": false,
+          "note": "Repository provisioning API and standard Git access."
+        },
+        {
+          "name": "Gitea",
+          "url": "https://docs.gitea.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Lightweight Git hosting and an API for operating your own service."
+        },
+        {
+          "name": "Forgejo",
+          "url": "https://forgejo.org/",
+          "score": 8,
+          "partial": false,
+          "note": "Self-hosted Git forge with automation APIs and scoped tokens."
+        },
+        {
+          "name": "Bitbucket Cloud",
+          "url": "https://developer.atlassian.com/cloud/bitbucket/rest/",
+          "score": 7,
+          "partial": false,
+          "note": "Git repository APIs with Atlassian workspace administration."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "data-platform",
+      "name": "Basin",
+      "purpose": "Data ingestion, Iceberg table catalog and analytics query services.",
+      "url": "https://www.cloudflare.com/products/data-platform/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "Databricks Data Intelligence Platform",
+          "url": "https://www.databricks.com/product/data-intelligence-platform",
+          "score": 9,
+          "partial": false,
+          "note": "Data ingestion, a governance catalog and managed SQL in one platform."
+        },
+        {
+          "name": "Snowflake Iceberg Tables",
+          "url": "https://docs.snowflake.com/en/user-guide/tables-iceberg",
+          "score": 9,
+          "partial": false,
+          "note": "Managed analytics and Iceberg table integration. Select ingestion separately."
+        },
+        {
+          "name": "AWS S3 Tables and Athena",
+          "url": "https://aws.amazon.com/s3/features/tables/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed Iceberg storage and catalog integration. Add Athena for SQL and an ingestion service."
+        },
+        {
+          "name": "Google BigLake",
+          "url": "https://cloud.google.com/biglake",
+          "score": 8,
+          "partial": false,
+          "note": "Iceberg-oriented data lake tooling with BigQuery integration."
+        },
+        {
+          "name": "Dremio",
+          "url": "https://www.dremio.com/platform/",
+          "score": 8,
+          "partial": false,
+          "note": "SQL query engine and lakehouse catalog. Plan ingestion and storage separately."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "cache-reserve",
+      "name": "Cache Reserve",
+      "purpose": "Persistent upstream caching that reduces requests to the origin.",
+      "url": "https://www.cloudflare.com/products/cache-reserve/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "bunny.net Perma-Cache",
+          "url": "https://docs.bunny.net/cdn/perma-cache",
+          "score": 9,
+          "partial": false,
+          "note": "Persistent storage-backed cache within Bunny CDN."
+        },
+        {
+          "name": "AWS CloudFront Origin Shield",
+          "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/origin-shield.html",
+          "score": 8,
+          "partial": true,
+          "note": "Consolidates cache misses before contacting origin. Retention follows CDN caching behavior."
+        },
+        {
+          "name": "Fastly Shielding",
+          "url": "https://www.fastly.com/documentation/guides/concepts/shielding/",
+          "score": 8,
+          "partial": true,
+          "note": "A designated cache layer reduces origin fetches. Eviction remains possible."
+        },
+        {
+          "name": "Akamai Tiered Distribution",
+          "url": "https://techdocs.akamai.com/property-mgr/docs/tiered-distribution",
+          "score": 8,
+          "partial": true,
+          "note": "A mid-tier cache offloads origin requests. Verify retention for the workload."
+        },
+        {
+          "name": "Apache Traffic Server",
+          "url": "https://trafficserver.apache.org/",
+          "score": 7,
+          "partial": true,
+          "note": "Run a disk-backed caching proxy and manage its own capacity and availability."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "d1",
+      "name": "D1",
+      "purpose": "Managed relational SQL with SQLite semantics and a serverless access model.",
+      "url": "https://www.cloudflare.com/products/d1/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "Turso",
+          "url": "https://turso.tech/",
+          "score": 9,
+          "partial": false,
+          "note": "SQLite-compatible managed databases with an edge-friendly client."
+        },
+        {
+          "name": "Neon",
+          "url": "https://neon.com/",
+          "score": 8,
+          "partial": true,
+          "note": "Serverless Postgres with branching. Convert SQLite schema and queries."
+        },
+        {
+          "name": "Supabase Postgres",
+          "url": "https://supabase.com/database",
+          "score": 8,
+          "partial": true,
+          "note": "Managed Postgres and a data API. Migrate from SQLite and review connection handling."
+        },
+        {
+          "name": "PlanetScale",
+          "url": "https://planetscale.com/",
+          "score": 7,
+          "partial": true,
+          "note": "Managed relational databases with scaling tools. Requires a dialect and client migration."
+        },
+        {
+          "name": "PocketBase",
+          "url": "https://pocketbase.io/",
+          "score": 7,
+          "partial": true,
+          "note": "Self-hosted SQLite-backed application backend. Plan scaling, backups and availability."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "hyperdrive",
+      "name": "Hyperdrive",
+      "purpose": "Connection pooling and optional query acceleration for remote databases.",
+      "url": "https://www.cloudflare.com/products/hyperdrive/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "Prisma Accelerate",
+          "url": "https://www.prisma.io/data-platform/accelerate",
+          "score": 9,
+          "partial": false,
+          "note": "Managed pooling and caching for supported Prisma workloads."
+        },
+        {
+          "name": "Amazon RDS Proxy",
+          "url": "https://aws.amazon.com/rds/proxy/",
+          "score": 8,
+          "partial": true,
+          "note": "Managed connection pooling for supported AWS databases. Add caching separately."
+        },
+        {
+          "name": "PgBouncer",
+          "url": "https://www.pgbouncer.org/",
+          "score": 8,
+          "partial": true,
+          "note": "Direct Postgres pooling. Operate the pooler and add caching separately."
+        },
+        {
+          "name": "Supavisor",
+          "url": "https://github.com/supabase/supavisor",
+          "score": 8,
+          "partial": true,
+          "note": "Multi-tenant Postgres pooling. Managed use is tied to Supabase and other installs require operations."
+        },
+        {
+          "name": "ProxySQL",
+          "url": "https://proxysql.com/",
+          "score": 7,
+          "partial": true,
+          "note": "MySQL-oriented proxy with pooling and a query cache. Operate its infrastructure."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "k2",
+      "name": "K2",
+      "purpose": "Durable ordered event streaming with publication, consumption and replay.",
+      "url": "https://www.cloudflare.com/products/k2/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "Confluent Cloud",
+          "url": "https://www.confluent.io/confluent-cloud/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed Kafka with partition ordering and a connector ecosystem."
+        },
+        {
+          "name": "Redpanda Cloud",
+          "url": "https://www.redpanda.com/redpanda-cloud",
+          "score": 9,
+          "partial": false,
+          "note": "Kafka-compatible managed event streams."
+        },
+        {
+          "name": "Amazon MSK",
+          "url": "https://aws.amazon.com/msk/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed Kafka with AWS integrations and a serverless option."
+        },
+        {
+          "name": "Aiven for Apache Kafka",
+          "url": "https://aiven.io/kafka",
+          "score": 8,
+          "partial": false,
+          "note": "Managed Kafka on several clouds."
+        },
+        {
+          "name": "Azure Event Hubs",
+          "url": "https://azure.microsoft.com/en-us/products/event-hubs",
+          "score": 8,
+          "partial": false,
+          "note": "Managed partitioned event streams with a Kafka endpoint."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "kv",
+      "name": "KV",
+      "purpose": "Managed, low-latency key-value reads for distributed applications.",
+      "url": "https://www.cloudflare.com/products/kv/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "Upstash Redis",
+          "url": "https://upstash.com/docs/redis/overall/getstarted",
+          "score": 9,
+          "partial": false,
+          "note": "Serverless Redis API and globally replicated database options."
+        },
+        {
+          "name": "Deno KV",
+          "url": "https://docs.deno.com/deploy/kv/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed key-value storage on Deno Deploy. Review runtime and consistency semantics."
+        },
+        {
+          "name": "Redis Cloud",
+          "url": "https://redis.io/cloud/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed Redis with active-active deployment options."
+        },
+        {
+          "name": "Amazon DynamoDB Global Tables",
+          "url": "https://aws.amazon.com/dynamodb/global-tables/",
+          "score": 8,
+          "partial": false,
+          "note": "Multi-region key-value access with DynamoDB data and capacity semantics."
+        },
+        {
+          "name": "Google Cloud Bigtable",
+          "url": "https://cloud.google.com/bigtable",
+          "score": 7,
+          "partial": false,
+          "note": "Managed wide-column and key-value workloads. Suits larger datasets and throughput."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "queues",
+      "name": "Queues",
+      "purpose": "Reliable asynchronous messaging with retries and background consumers.",
+      "url": "https://www.cloudflare.com/products/queues/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "Amazon SQS",
+          "url": "https://aws.amazon.com/sqs/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed standard and FIFO queues with dead-letter support."
+        },
+        {
+          "name": "Google Cloud Pub/Sub",
+          "url": "https://cloud.google.com/pubsub",
+          "score": 9,
+          "partial": false,
+          "note": "Managed event delivery with push and pull consumers."
+        },
+        {
+          "name": "Azure Service Bus",
+          "url": "https://azure.microsoft.com/en-us/products/service-bus",
+          "score": 8,
+          "partial": false,
+          "note": "Managed queues and topics with dead lettering and ordering options."
+        },
+        {
+          "name": "Upstash QStash",
+          "url": "https://upstash.com/docs/qstash/overall/getstarted",
+          "score": 8,
+          "partial": false,
+          "note": "HTTP push delivery, retries and scheduled messages."
+        },
+        {
+          "name": "RabbitMQ",
+          "url": "https://www.rabbitmq.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Flexible routing and broker queues. Run a cluster or use a managed host."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "r2",
+      "name": "R2",
+      "purpose": "S3-compatible object storage with a focus on low outbound transfer costs.",
+      "url": "https://www.cloudflare.com/products/r2/",
+      "category": "storage",
+      "alternatives": [
+        {
+          "name": "Backblaze B2",
+          "url": "https://www.backblaze.com/cloud-storage",
+          "score": 9,
+          "partial": false,
+          "note": "S3-compatible storage with outbound transfer terms worth checking for your workload."
+        },
+        {
+          "name": "Wasabi",
+          "url": "https://wasabi.com/cloud-storage",
+          "score": 9,
+          "partial": false,
+          "note": "S3-compatible storage. Check retention and acceptable-use terms."
+        },
+        {
+          "name": "Tigris",
+          "url": "https://www.tigrisdata.com/",
+          "score": 8,
+          "partial": false,
+          "note": "S3-compatible object storage with global distribution."
+        },
+        {
+          "name": "Bunny Storage",
+          "url": "https://bunny.net/storage/",
+          "score": 8,
+          "partial": true,
+          "note": "Object storage paired with Bunny CDN. Confirm S3 API needs before migration."
+        },
+        {
+          "name": "Amazon S3",
+          "url": "https://aws.amazon.com/s3/",
+          "score": 8,
+          "partial": false,
+          "note": "Broad API compatibility and ecosystem. Model outbound transfer separately."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "agents",
+      "name": "Agents",
+      "purpose": "Framework for building stateful AI applications with tools and durable sessions.",
+      "url": "https://www.cloudflare.com/products/agents/",
+      "category": "ai",
+      "alternatives": [
+        {
+          "name": "LangGraph",
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "score": 9,
+          "partial": false,
+          "note": "Graph-based agent execution with persistence and human-in-the-loop controls."
+        },
+        {
+          "name": "Mastra",
+          "url": "https://mastra.ai/",
+          "score": 9,
+          "partial": false,
+          "note": "TypeScript agents, workflows and memory for a similar developer audience."
+        },
+        {
+          "name": "Google Agent Development Kit",
+          "url": "https://google.github.io/adk-docs/",
+          "score": 8,
+          "partial": false,
+          "note": "Agent framework with tools, sessions and multi-agent composition."
+        },
+        {
+          "name": "OpenAI Agents SDK",
+          "url": "https://openai.github.io/openai-agents-python/",
+          "score": 8,
+          "partial": false,
+          "note": "Agents, tool execution, handoffs and tracing. Choose hosting and durable state separately."
+        },
+        {
+          "name": "Pydantic AI",
+          "url": "https://ai.pydantic.dev/",
+          "score": 7,
+          "partial": false,
+          "note": "Typed Python agent framework with tools and multiple model providers."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "ai-gateway",
+      "name": "AI Gateway",
+      "purpose": "Model API proxy for routing, controls, usage tracking and telemetry.",
+      "url": "https://www.cloudflare.com/products/ai-gateway/",
+      "category": "ai",
+      "alternatives": [
+        {
+          "name": "Portkey",
+          "url": "https://portkey.ai/",
+          "score": 9,
+          "partial": false,
+          "note": "Model routing, observability and gateway controls from one service."
+        },
+        {
+          "name": "LiteLLM Proxy",
+          "url": "https://docs.litellm.ai/docs/simple_proxy",
+          "score": 9,
+          "partial": false,
+          "note": "Self-hostable multi-provider gateway with budgets and routing controls."
+        },
+        {
+          "name": "Helicone",
+          "url": "https://www.helicone.ai/",
+          "score": 8,
+          "partial": false,
+          "note": "LLM gateway and request observability with cost tracking."
+        },
+        {
+          "name": "OpenRouter",
+          "url": "https://openrouter.ai/docs",
+          "score": 8,
+          "partial": false,
+          "note": "Unified model API and routing. Validate enterprise logging and policy requirements."
+        },
+        {
+          "name": "Kong AI Gateway",
+          "url": "https://konghq.com/products/kong-ai-gateway",
+          "score": 8,
+          "partial": false,
+          "note": "AI traffic policies and provider mediation in an API-gateway stack."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "ai-search",
+      "name": "AI Search",
+      "purpose": "Managed document ingestion, retrieval and generation for knowledge-grounded apps.",
+      "url": "https://www.cloudflare.com/products/ai-search/",
+      "category": "ai",
+      "alternatives": [
+        {
+          "name": "Amazon Bedrock Knowledge Bases",
+          "url": "https://aws.amazon.com/bedrock/knowledge-bases/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed retrieval and generation with AWS integrations."
+        },
+        {
+          "name": "Vertex AI Search",
+          "url": "https://cloud.google.com/generative-ai-app-builder/docs/enterprise-search-introduction",
+          "score": 9,
+          "partial": false,
+          "note": "Managed ingestion and semantic search for enterprise data."
+        },
+        {
+          "name": "Azure AI Search",
+          "url": "https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search",
+          "score": 8,
+          "partial": false,
+          "note": "Managed indexing and hybrid retrieval. Application generation can run separately."
+        },
+        {
+          "name": "Pinecone Assistant",
+          "url": "https://docs.pinecone.io/guides/assistant/overview",
+          "score": 8,
+          "partial": false,
+          "note": "Managed document retrieval and grounded answers via API."
+        },
+        {
+          "name": "OpenAI File Search",
+          "url": "https://platform.openai.com/docs/guides/tools-file-search",
+          "score": 8,
+          "partial": false,
+          "note": "Hosted document retrieval inside the Responses API."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "vectorize",
+      "name": "Vectorize",
+      "purpose": "Managed vector indexing and similarity search.",
+      "url": "https://www.cloudflare.com/products/vectorize/",
+      "category": "ai",
+      "alternatives": [
+        {
+          "name": "Pinecone",
+          "url": "https://www.pinecone.io/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed vector indexing with filtering and a dedicated retrieval API."
+        },
+        {
+          "name": "Qdrant Cloud",
+          "url": "https://qdrant.tech/cloud/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed vector search with filtering and an open-source engine."
+        },
+        {
+          "name": "Weaviate Cloud",
+          "url": "https://docs.weaviate.io/cloud",
+          "score": 8,
+          "partial": false,
+          "note": "Managed vector database with hybrid retrieval."
+        },
+        {
+          "name": "Zilliz Cloud",
+          "url": "https://zilliz.com/cloud",
+          "score": 8,
+          "partial": false,
+          "note": "Managed Milvus for vector-scale workloads."
+        },
+        {
+          "name": "Supabase pgvector",
+          "url": "https://supabase.com/docs/guides/database/extensions/pgvector",
+          "score": 8,
+          "partial": false,
+          "note": "Vector search alongside relational data in Postgres."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "web3",
+      "name": "Web3",
+      "purpose": "Managed RPC endpoints and blockchain infrastructure.",
+      "url": "https://www.cloudflare.com/products/web3/",
+      "category": "ai",
+      "alternatives": [
+        {
+          "name": "Alchemy",
+          "url": "https://www.alchemy.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed RPC with indexed APIs and tooling across supported chains."
+        },
+        {
+          "name": "QuickNode",
+          "url": "https://www.quicknode.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Multi-chain RPC with infrastructure add-ons and streaming."
+        },
+        {
+          "name": "Infura",
+          "url": "https://www.infura.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed Web3 endpoints with Ethereum ecosystem integration."
+        },
+        {
+          "name": "Chainstack",
+          "url": "https://chainstack.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed shared and dedicated node endpoints."
+        },
+        {
+          "name": "Ankr RPC",
+          "url": "https://www.ankr.com/rpc/",
+          "score": 8,
+          "partial": false,
+          "note": "Hosted RPC across supported chains. Compare method coverage and quotas."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "workers-ai",
+      "name": "Workers AI",
+      "purpose": "API inference for hosted models without running model infrastructure.",
+      "url": "https://www.cloudflare.com/products/workers-ai/",
+      "category": "ai",
+      "alternatives": [
+        {
+          "name": "Together AI",
+          "url": "https://www.together.ai/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed inference across open-weight models and dedicated deployments."
+        },
+        {
+          "name": "Fireworks AI",
+          "url": "https://fireworks.ai/",
+          "score": 9,
+          "partial": false,
+          "note": "Hosted inference with model serving and customization options."
+        },
+        {
+          "name": "GroqCloud",
+          "url": "https://console.groq.com/docs/overview",
+          "score": 8,
+          "partial": false,
+          "note": "Managed inference for its supported model catalog."
+        },
+        {
+          "name": "Hugging Face Inference Providers",
+          "url": "https://huggingface.co/docs/inference-providers/index",
+          "score": 8,
+          "partial": false,
+          "note": "Unified API for models hosted by participating inference providers."
+        },
+        {
+          "name": "AWS Bedrock",
+          "url": "https://aws.amazon.com/bedrock/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed inference with AWS identity and governance. Model and region coverage varies."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "images",
+      "name": "Images",
+      "purpose": "Store, transform and deliver images at scale.",
+      "url": "https://www.cloudflare.com/products/images/",
+      "category": "media",
+      "alternatives": [
+        {
+          "name": "ImageKit",
+          "url": "https://imagekit.io/",
+          "score": 9,
+          "partial": false,
+          "note": "Image transformations, optimization, delivery and media storage."
+        },
+        {
+          "name": "Cloudinary",
+          "url": "https://cloudinary.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed asset storage, transformation and delivery with extensive media tooling."
+        },
+        {
+          "name": "imgix",
+          "url": "https://www.imgix.com/",
+          "score": 8,
+          "partial": false,
+          "note": "URL-driven transformations and optimization connected to existing origins."
+        },
+        {
+          "name": "bunny.net Optimizer",
+          "url": "https://bunny.net/optimizer/",
+          "score": 8,
+          "partial": false,
+          "note": "CDN image optimization paired with Bunny storage or an existing origin."
+        },
+        {
+          "name": "imgproxy",
+          "url": "https://imgproxy.net/",
+          "score": 7,
+          "partial": true,
+          "note": "Self-hosted transformation engine. Bring storage and delivery infrastructure."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "realtime",
+      "name": "RealtimeKit",
+      "purpose": "SDKs and infrastructure for embedding live voice and video in applications.",
+      "url": "https://www.cloudflare.com/products/realtime/",
+      "category": "media",
+      "alternatives": [
+        {
+          "name": "LiveKit Cloud",
+          "url": "https://livekit.io/cloud",
+          "score": 9,
+          "partial": false,
+          "note": "Managed real-time rooms and SDKs with an open-source server option."
+        },
+        {
+          "name": "Daily",
+          "url": "https://www.daily.co/",
+          "score": 9,
+          "partial": false,
+          "note": "Video and audio APIs with embeddable experiences."
+        },
+        {
+          "name": "Agora RTC",
+          "url": "https://www.agora.io/en/products/video-call/",
+          "score": 8,
+          "partial": false,
+          "note": "Real-time voice and video with client SDKs."
+        },
+        {
+          "name": "Vonage Video API",
+          "url": "https://developer.vonage.com/en/video/overview",
+          "score": 8,
+          "partial": false,
+          "note": "Video sessions, recording and integration SDKs."
+        },
+        {
+          "name": "Twilio Video",
+          "url": "https://www.twilio.com/en-us/video",
+          "score": 8,
+          "partial": false,
+          "note": "Programmable video rooms and SDKs. Compare platform and recording requirements."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "stream",
+      "name": "Stream",
+      "purpose": "Managed video ingest, encoding, playback and live streaming.",
+      "url": "https://www.cloudflare.com/products/stream/",
+      "category": "media",
+      "alternatives": [
+        {
+          "name": "Mux Video",
+          "url": "https://www.mux.com/video",
+          "score": 9,
+          "partial": false,
+          "note": "Managed encoding, playback, live streaming and video analytics."
+        },
+        {
+          "name": "Bunny Stream",
+          "url": "https://bunny.net/stream/",
+          "score": 9,
+          "partial": false,
+          "note": "Encoding, hosting and playback integrated with Bunny CDN."
+        },
+        {
+          "name": "api.video",
+          "url": "https://api.video/",
+          "score": 8,
+          "partial": false,
+          "note": "API-based video hosting, encoding and livestreaming."
+        },
+        {
+          "name": "AWS IVS",
+          "url": "https://aws.amazon.com/ivs/",
+          "score": 8,
+          "partial": true,
+          "note": "Managed low-latency live video. Use other services for a full on-demand library."
+        },
+        {
+          "name": "Bitmovin Encoding",
+          "url": "https://developer.bitmovin.com/encoding/docs/documentation",
+          "score": 7,
+          "partial": true,
+          "note": "Managed encoding with companion player tooling. Bring storage and distribution."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "bot-management",
+      "name": "Bot Management",
+      "purpose": "Identify and mitigate malicious automation across websites and APIs.",
+      "url": "https://www.cloudflare.com/products/bot-management/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "DataDome",
+          "url": "https://datadome.co/",
+          "score": 9,
+          "partial": false,
+          "note": "Dedicated bot and online-fraud protection for web, mobile and API traffic."
+        },
+        {
+          "name": "HUMAN Bot Defender",
+          "url": "https://docs.humansecurity.com/applications/getting-started-with-bot-defender",
+          "score": 9,
+          "partial": false,
+          "note": "Enterprise bot and application abuse detection."
+        },
+        {
+          "name": "Kasada",
+          "url": "https://www.kasada.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed bot mitigation focused on automated abuse."
+        },
+        {
+          "name": "Akamai Bot Manager",
+          "url": "https://techdocs.akamai.com/cloud-security/docs/about-bots",
+          "score": 8,
+          "partial": false,
+          "note": "Bot detection within Akamai's application-security stack."
+        },
+        {
+          "name": "Imperva Advanced Bot Protection",
+          "url": "https://www.imperva.com/products/advanced-bot-protection-management/",
+          "score": 8,
+          "partial": false,
+          "note": "Bot detection integrated with Imperva application protection."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "client-side-security",
+      "name": "Client-Side Security",
+      "purpose": "Detect and control third-party scripts and sensitive browser-side behavior.",
+      "url": "https://www.cloudflare.com/products/client-side-security/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "Jscrambler",
+          "url": "https://jscrambler.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Client-side script visibility and security policy enforcement."
+        },
+        {
+          "name": "Reflectiz",
+          "url": "https://www.reflectiz.com/",
+          "score": 9,
+          "partial": false,
+          "note": "External monitoring of browser-side third parties and data exposure."
+        },
+        {
+          "name": "Akamai Client-Side Protection & Compliance",
+          "url": "https://techdocs.akamai.com/cloud-security/docs/page-integrity-manager",
+          "score": 8,
+          "partial": false,
+          "note": "Script monitoring and policy controls for sensitive pages."
+        },
+        {
+          "name": "HUMAN Client-Side Defense",
+          "url": "https://docs.humansecurity.com/applications/cd-introduction",
+          "score": 8,
+          "partial": false,
+          "note": "Inventory and guardrails for third-party browser scripts."
+        },
+        {
+          "name": "Source Defense",
+          "url": "https://sourcedefense.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Client-side script controls focused on sensitive user data."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "ddos",
+      "name": "DDoS Protection",
+      "purpose": "Mitigate volumetric attacks and application-layer floods across a deployment.",
+      "url": "https://www.cloudflare.com/products/ddos/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "Akamai Prolexic",
+          "url": "https://www.akamai.com/products/prolexic-solutions",
+          "score": 9,
+          "partial": false,
+          "note": "Network scrubbing. Pair it with App & API Protector for application-edge controls."
+        },
+        {
+          "name": "AWS Shield",
+          "url": "https://aws.amazon.com/shield/",
+          "score": 9,
+          "partial": false,
+          "note": "DDoS protection for supported AWS edge and network resources. Combine with AWS WAF as needed."
+        },
+        {
+          "name": "Google Cloud Armor",
+          "url": "https://cloud.google.com/armor",
+          "score": 8,
+          "partial": false,
+          "note": "Network edge and application defenses for supported Google Cloud entry points."
+        },
+        {
+          "name": "Radware DDoS Protection",
+          "url": "https://www.radware.com/solutions/ddos-protection/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed scrubbing and mitigation with enterprise deployment options."
+        },
+        {
+          "name": "NETSCOUT Arbor Cloud",
+          "url": "https://www.netscout.com/product/arbor-cloud",
+          "score": 8,
+          "partial": false,
+          "note": "Managed DDoS scrubbing, strongest for network-level use cases."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "magic-transit",
+      "name": "Magic Transit",
+      "purpose": "Network-level DDoS scrubbing for routed customer IP networks.",
+      "url": "https://www.cloudflare.com/products/magic-transit/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "Akamai Prolexic",
+          "url": "https://www.akamai.com/products/prolexic-solutions",
+          "score": 9,
+          "partial": false,
+          "note": "Network DDoS scrubbing with routed deployment options."
+        },
+        {
+          "name": "NETSCOUT Arbor Cloud",
+          "url": "https://www.netscout.com/product/arbor-cloud",
+          "score": 9,
+          "partial": false,
+          "note": "BGP-based cloud scrubbing with options for hybrid Arbor deployments."
+        },
+        {
+          "name": "Radware Cloud DDoS Protection",
+          "url": "https://www.radware.com/products/cloud-ddos-protection-service/",
+          "score": 8,
+          "partial": false,
+          "note": "Cloud scrubbing for network infrastructure with enterprise response support."
+        },
+        {
+          "name": "Gcore DDoS Protection",
+          "url": "https://gcore.com/ddos-protection",
+          "score": 8,
+          "partial": false,
+          "note": "Network and application mitigation. Confirm availability for your IP prefixes and locations."
+        },
+        {
+          "name": "F5 Distributed Cloud DDoS Mitigation",
+          "url": "https://docs.cloud.f5.com/docs-v2/ddos-and-transit-services/how-tos/network-firewall/l3l4-ddos-mitigation",
+          "score": 8,
+          "partial": false,
+          "note": "Cloud scrubbing for enterprise network and application traffic."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "network-firewall",
+      "name": "Network Firewall",
+      "purpose": "Centrally managed network firewall as a service for enterprise traffic.",
+      "url": "https://www.cloudflare.com/products/network-firewall/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "Cato FWaaS",
+          "url": "https://www.catonetworks.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Cloud firewall in a combined SASE and WAN platform."
+        },
+        {
+          "name": "Palo Alto Prisma Access",
+          "url": "https://docs.paloaltonetworks.com/prisma-access/administration/prisma-access-overview",
+          "score": 9,
+          "partial": false,
+          "note": "Cloud-delivered network security and centralized policies."
+        },
+        {
+          "name": "Fortinet FortiSASE",
+          "url": "https://www.fortinet.com/products/sase",
+          "score": 8,
+          "partial": false,
+          "note": "Cloud firewall capabilities and integration with Fortinet deployments."
+        },
+        {
+          "name": "AWS Network Firewall",
+          "url": "https://aws.amazon.com/network-firewall/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed stateful and stateless filtering on AWS network paths."
+        },
+        {
+          "name": "Azure Firewall",
+          "url": "https://azure.microsoft.com/en-us/products/azure-firewall",
+          "score": 8,
+          "partial": false,
+          "note": "Managed network security for Azure virtual networks and routed connections."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "rate-limiting",
+      "name": "Rate Limiting",
+      "purpose": "Enforce request limits to control abusive or bursty HTTP traffic.",
+      "url": "https://www.cloudflare.com/products/rate-limiting/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "Fastly Edge Rate Limiting",
+          "url": "https://www.fastly.com/documentation/guides/concepts/rate-limiting/",
+          "score": 9,
+          "partial": false,
+          "note": "Edge request counters and penalty boxes for request policies."
+        },
+        {
+          "name": "AWS WAF Rate-Based Rules",
+          "url": "https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-type-rate-based.html",
+          "score": 9,
+          "partial": false,
+          "note": "Rate-based enforcement on supported AWS integrations."
+        },
+        {
+          "name": "Google Cloud Armor Rate Limiting",
+          "url": "https://cloud.google.com/armor/docs/rate-limiting-overview",
+          "score": 8,
+          "partial": false,
+          "note": "Throttle or temporarily ban matching keys at the Google Cloud edge."
+        },
+        {
+          "name": "Kong Rate Limiting",
+          "url": "https://developer.konghq.com/plugins/rate-limiting/",
+          "score": 8,
+          "partial": false,
+          "note": "API gateway throttling. Deployment mode affects cross-node counters."
+        },
+        {
+          "name": "NGINX limit_req",
+          "url": "https://nginx.org/en/docs/http/ngx_http_limit_req_module.html",
+          "score": 7,
+          "partial": false,
+          "note": "Self-managed request limits for reverse-proxy traffic."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "ssl",
+      "name": "SSL",
+      "purpose": "Issue or terminate publicly trusted TLS for web applications.",
+      "url": "https://www.cloudflare.com/products/ssl/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "AWS CloudFront TLS",
+          "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/using-https.html",
+          "score": 9,
+          "partial": false,
+          "note": "Managed HTTPS delivery with CloudFront and ACM certificates."
+        },
+        {
+          "name": "Fastly TLS",
+          "url": "https://www.fastly.com/documentation/guides/getting-started/domains/securing-domains/setting-up-tls-with-certificates-fastly-manages/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed or uploaded certificates for Fastly edge delivery."
+        },
+        {
+          "name": "Google Cloud Certificate Manager",
+          "url": "https://cloud.google.com/certificate-manager",
+          "score": 8,
+          "partial": false,
+          "note": "Certificate lifecycle for supported Google load balancers."
+        },
+        {
+          "name": "Caddy Automatic HTTPS",
+          "url": "https://caddyserver.com/docs/automatic-https",
+          "score": 8,
+          "partial": false,
+          "note": "Automated TLS on a self-hosted web server and reverse proxy."
+        },
+        {
+          "name": "Let's Encrypt",
+          "url": "https://letsencrypt.org/",
+          "score": 8,
+          "partial": true,
+          "note": "Free ACME certificate issuance. Terminate TLS at your own proxy or server."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "turnstile",
+      "name": "Turnstile",
+      "purpose": "Human verification for forms and other abuse-prone web actions.",
+      "url": "https://www.cloudflare.com/products/turnstile/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "Friendly Captcha",
+          "url": "https://friendlycaptcha.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Privacy-oriented verification with a proof-of-work approach."
+        },
+        {
+          "name": "hCaptcha",
+          "url": "https://www.hcaptcha.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Widely integrated bot challenges with different experience modes."
+        },
+        {
+          "name": "ALTCHA",
+          "url": "https://altcha.org/",
+          "score": 8,
+          "partial": false,
+          "note": "Open-source proof-of-work widget with self-hosting available."
+        },
+        {
+          "name": "Google reCAPTCHA",
+          "url": "https://cloud.google.com/security/products/recaptcha",
+          "score": 8,
+          "partial": false,
+          "note": "Managed risk scoring and challenges. Review privacy and integration implications."
+        },
+        {
+          "name": "Prosopo Procaptcha",
+          "url": "https://prosopo.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Bot verification with challenge and proof-of-work options."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "waf",
+      "name": "WAF",
+      "purpose": "Filter malicious HTTP requests with managed and configurable rules.",
+      "url": "https://www.cloudflare.com/products/waf/",
+      "category": "security",
+      "alternatives": [
+        {
+          "name": "Fastly Next-Gen WAF",
+          "url": "https://www.fastly.com/products/web-application-api-protection",
+          "score": 9,
+          "partial": false,
+          "note": "Managed application and API protections with multiple deployment modes."
+        },
+        {
+          "name": "Akamai App & API Protector",
+          "url": "https://www.akamai.com/products/app-and-api-protector",
+          "score": 9,
+          "partial": false,
+          "note": "Enterprise edge WAF with integrated application protection."
+        },
+        {
+          "name": "AWS WAF",
+          "url": "https://aws.amazon.com/waf/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed and custom rules for supported AWS entry points."
+        },
+        {
+          "name": "Google Cloud Armor",
+          "url": "https://cloud.google.com/armor",
+          "score": 8,
+          "partial": false,
+          "note": "Managed WAF rules and custom policies on Google Cloud load balancers."
+        },
+        {
+          "name": "Imperva WAF",
+          "url": "https://www.imperva.com/products/web-application-firewall-waf/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed application protection for varied origin deployments."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "advanced-certificate-manager",
+      "name": "Advanced Certificate Manager",
+      "purpose": "Manage certificate issuance and lifecycle with custom names and deployment controls.",
+      "url": "https://www.cloudflare.com/products/advanced-certificate-manager/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Fastly TLS",
+          "url": "https://www.fastly.com/documentation/guides/getting-started/domains/securing-domains/setting-up-tls-with-certificates-fastly-manages/",
+          "score": 9,
+          "partial": false,
+          "note": "Hosted certificate issuance and certificate management for edge domains."
+        },
+        {
+          "name": "AWS Certificate Manager",
+          "url": "https://aws.amazon.com/certificate-manager/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed certificates and renewal for supported AWS services."
+        },
+        {
+          "name": "Google Cloud Certificate Manager",
+          "url": "https://cloud.google.com/certificate-manager",
+          "score": 8,
+          "partial": false,
+          "note": "Certificate maps and managed issuance for Google Cloud load balancers."
+        },
+        {
+          "name": "DigiCert Trust Lifecycle Manager",
+          "url": "https://docs.digicert.com/en/trust-lifecycle-manager.html",
+          "score": 8,
+          "partial": false,
+          "note": "Cross-environment certificate inventory and lifecycle automation."
+        },
+        {
+          "name": "cert-manager",
+          "url": "https://cert-manager.io/",
+          "score": 7,
+          "partial": true,
+          "note": "Automate certificates on Kubernetes. You operate the control plane and ingress."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "analytics",
+      "name": "Analytics",
+      "purpose": "Track web usage and infrastructure signals across delivered applications.",
+      "url": "https://www.cloudflare.com/products/analytics/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Datadog",
+          "url": "https://www.datadoghq.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Combine web experience, network, application and security telemetry."
+        },
+        {
+          "name": "Fastly Real-Time Analytics",
+          "url": "https://www.fastly.com/documentation/reference/api/metrics-stats/realtime/",
+          "score": 8,
+          "partial": true,
+          "note": "Direct edge-delivery metrics for Fastly traffic. Add web analytics as needed."
+        },
+        {
+          "name": "Grafana Cloud",
+          "url": "https://grafana.com/products/cloud/",
+          "score": 8,
+          "partial": true,
+          "note": "Build dashboards across logs, metrics and traces from connected sources."
+        },
+        {
+          "name": "CloudFront Monitoring",
+          "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/monitoring-using-cloudwatch.html",
+          "score": 8,
+          "partial": true,
+          "note": "CDN metrics and alarms in CloudWatch. Bring app instrumentation for user analytics."
+        },
+        {
+          "name": "Plausible",
+          "url": "https://plausible.io/docs",
+          "score": 7,
+          "partial": true,
+          "note": "Track web usage with a lightweight dashboard. Bring separate security telemetry."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "api-shield",
+      "name": "API Shield",
+      "purpose": "Discover, monitor and enforce security policies for public APIs.",
+      "url": "https://www.cloudflare.com/products/api-shield/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Akamai API Security",
+          "url": "https://www.akamai.com/products/api-security",
+          "score": 9,
+          "partial": false,
+          "note": "API discovery, posture and behavioral analysis. Evaluate perimeter enforcement separately."
+        },
+        {
+          "name": "Salt Security",
+          "url": "https://salt.security/",
+          "score": 9,
+          "partial": false,
+          "note": "API discovery, context and runtime threat detection."
+        },
+        {
+          "name": "F5 Distributed Cloud API Security",
+          "url": "https://www.f5.com/products/distributed-cloud-services/api-security",
+          "score": 8,
+          "partial": false,
+          "note": "API discovery and protection across distributed deployments."
+        },
+        {
+          "name": "Wallarm",
+          "url": "https://docs.wallarm.com/quickstart/getting-started/",
+          "score": 8,
+          "partial": false,
+          "note": "API inventory, risk visibility and traffic protection."
+        },
+        {
+          "name": "Kong Gateway",
+          "url": "https://konghq.com/products/kong-gateway",
+          "score": 8,
+          "partial": true,
+          "note": "Compose authentication, schema validation and traffic policies. Add discovery and analytics as needed."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "argo-smart-routing",
+      "name": "Argo Smart Routing",
+      "purpose": "Improve performance by optimizing routes between the network edge and origin.",
+      "url": "https://www.cloudflare.com/products/argo-smart-routing/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Akamai SureRoute",
+          "url": "https://techdocs.akamai.com/property-mgr/docs/sureroute-beh",
+          "score": 9,
+          "partial": false,
+          "note": "Optimizes edge-to-origin paths for suitable origin traffic."
+        },
+        {
+          "name": "Amazon Global Accelerator",
+          "url": "https://aws.amazon.com/global-accelerator/",
+          "score": 8,
+          "partial": false,
+          "note": "Routes from anycast addresses over the AWS backbone to supported endpoints."
+        },
+        {
+          "name": "Azure Front Door",
+          "url": "https://azure.microsoft.com/en-us/products/frontdoor",
+          "score": 8,
+          "partial": false,
+          "note": "Global HTTP delivery and origin routing over Microsoft's network."
+        },
+        {
+          "name": "Google Cloud Global Load Balancing",
+          "url": "https://cloud.google.com/load-balancing",
+          "score": 8,
+          "partial": false,
+          "note": "Global entry point with Google network transport and origin selection."
+        },
+        {
+          "name": "Fastly Origin Shielding",
+          "url": "https://www.fastly.com/documentation/guides/concepts/shielding/",
+          "score": 7,
+          "partial": true,
+          "note": "Reduce origin hops and requests with a shield region. Uses a configured shield location."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "cdn",
+      "name": "CDN",
+      "purpose": "Cache and deliver web content through a geographically distributed network.",
+      "url": "https://www.cloudflare.com/products/cdn/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Fastly CDN",
+          "url": "https://www.fastly.com/products/cdn",
+          "score": 9,
+          "partial": false,
+          "note": "Programmable edge cache with instant purge and detailed controls."
+        },
+        {
+          "name": "bunny.net CDN",
+          "url": "https://bunny.net/cdn/",
+          "score": 9,
+          "partial": false,
+          "note": "Straightforward CDN delivery with pull zones and origin controls."
+        },
+        {
+          "name": "Amazon CloudFront",
+          "url": "https://aws.amazon.com/cloudfront/",
+          "score": 9,
+          "partial": false,
+          "note": "Global CDN with AWS origins and edge integrations."
+        },
+        {
+          "name": "Akamai Ion",
+          "url": "https://techdocs.akamai.com/delivery-mgr-rules/reference/accelerate-delivery-offload-origin-ion",
+          "score": 8,
+          "partial": false,
+          "note": "Enterprise CDN and web performance optimization."
+        },
+        {
+          "name": "Google Cloud CDN",
+          "url": "https://cloud.google.com/cdn",
+          "score": 8,
+          "partial": false,
+          "note": "Managed content caching integrated with Google's load-balancing stack."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "china-network",
+      "name": "China Network",
+      "purpose": "Serve users in mainland China from infrastructure intended for that market.",
+      "url": "https://www.cloudflare.com/products/china-network/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Alibaba Cloud CDN",
+          "url": "https://www.alibabacloud.com/product/cdn",
+          "score": 9,
+          "partial": false,
+          "note": "Mainland China delivery through a regional cloud operator. Confirm ICP requirements."
+        },
+        {
+          "name": "Tencent Cloud CDN",
+          "url": "https://www.tencentcloud.com/products/cdn",
+          "score": 9,
+          "partial": false,
+          "note": "CDN with mainland China service options and regional configuration."
+        },
+        {
+          "name": "Huawei Cloud CDN",
+          "url": "https://www.huaweicloud.com/intl/en-us/product/cdn.html",
+          "score": 8,
+          "partial": false,
+          "note": "China and international CDN coverage. Confirm local onboarding."
+        },
+        {
+          "name": "CDNetworks",
+          "url": "https://www.cdnetworks.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Asia-focused delivery and China acceleration services."
+        },
+        {
+          "name": "BaishanCloud",
+          "url": "https://www.baishancloud.com/",
+          "score": 8,
+          "partial": false,
+          "note": "CDN and edge services with a China footprint. Verify contracting and local coverage."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "custom-domain-protection",
+      "name": "Custom Domain Protection",
+      "purpose": "Protect high-value domains with registrar controls and registry lock.",
+      "url": "https://www.cloudflare.com/products/custom-domain-protection/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "CSC Domain Security",
+          "url": "https://www.cscdbs.com/en/solutions/registry-locks/",
+          "score": 9,
+          "partial": false,
+          "note": "Enterprise registrar and domain portfolio protection."
+        },
+        {
+          "name": "Markmonitor",
+          "url": "https://www.markmonitor.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Corporate domain management with high-security registrar workflows."
+        },
+        {
+          "name": "Com Laude",
+          "url": "https://comlaude.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Corporate registrar and registry-lock options for eligible domains."
+        },
+        {
+          "name": "Safenames",
+          "url": "https://www.safenames.net/domain-names/domain-management",
+          "score": 8,
+          "partial": false,
+          "note": "Corporate registrar and locking options. Confirm the process for each TLD."
+        },
+        {
+          "name": "Gandi Corporate Services",
+          "url": "https://news.gandi.net/en/2022/09/gandi-corporate-services-for-the-security-of-your-domain-names/",
+          "score": 8,
+          "partial": false,
+          "note": "Corporate domain management with security options. Confirm registry-lock availability per TLD."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "ddos-for-web",
+      "name": "DDoS for Web",
+      "purpose": "Mitigate HTTP-layer floods at the edge before they reach web applications.",
+      "url": "https://www.cloudflare.com/products/ddos-for-web/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Akamai App & API Protector",
+          "url": "https://www.akamai.com/products/app-and-api-protector",
+          "score": 9,
+          "partial": false,
+          "note": "Application-edge protections with web attack mitigation."
+        },
+        {
+          "name": "AWS Shield with AWS WAF",
+          "url": "https://aws.amazon.com/shield/",
+          "score": 9,
+          "partial": false,
+          "note": "Protect supported AWS edge services and add WAF rules for HTTP-layer attacks."
+        },
+        {
+          "name": "Google Cloud Armor",
+          "url": "https://cloud.google.com/armor",
+          "score": 8,
+          "partial": false,
+          "note": "Edge mitigation and adaptive protection for supported HTTP applications."
+        },
+        {
+          "name": "Fastly DDoS Protection",
+          "url": "https://www.fastly.com/products/ddos-protection",
+          "score": 8,
+          "partial": false,
+          "note": "Automatic edge mitigation for websites and applications behind Fastly."
+        },
+        {
+          "name": "Imperva DDoS Protection",
+          "url": "https://www.imperva.com/products/ddos-protection/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed website and network DDoS options. Review website onboarding."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "dns",
+      "name": "DNS",
+      "purpose": "Host public authoritative DNS zones with a managed provider.",
+      "url": "https://www.cloudflare.com/products/dns/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Amazon Route 53",
+          "url": "https://aws.amazon.com/route53/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed authoritative DNS with rich policy-based routing."
+        },
+        {
+          "name": "IBM NS1 Connect",
+          "url": "https://www.ibm.com/products/ns1-connect",
+          "score": 9,
+          "partial": false,
+          "note": "Authoritative DNS with traffic steering and application-aware policies."
+        },
+        {
+          "name": "DNS Made Easy",
+          "url": "https://dnsmadeeasy.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Authoritative DNS with failover options and dedicated DNS tooling."
+        },
+        {
+          "name": "Google Cloud DNS",
+          "url": "https://cloud.google.com/dns",
+          "score": 8,
+          "partial": false,
+          "note": "Managed public and private zones with Google Cloud integration."
+        },
+        {
+          "name": "deSEC",
+          "url": "https://desec.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Free managed DNS with DNSSEC and API automation."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "email-routing",
+      "name": "Email Routing",
+      "purpose": "Forward email sent to aliases on your domain into existing inboxes.",
+      "url": "https://www.cloudflare.com/products/email-routing/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "ImprovMX",
+          "url": "https://improvmx.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Domain aliases and forwarding built around existing inboxes."
+        },
+        {
+          "name": "Forward Email",
+          "url": "https://forwardemail.net/",
+          "score": 9,
+          "partial": false,
+          "note": "Custom-domain forwarding with broader mailbox options."
+        },
+        {
+          "name": "SimpleLogin",
+          "url": "https://simplelogin.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Privacy aliases and custom domains with reply handling."
+        },
+        {
+          "name": "addy.io",
+          "url": "https://addy.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Alias forwarding with custom domains and privacy controls."
+        },
+        {
+          "name": "Pobox at Fastmail",
+          "url": "https://www.fastmail.com/pobox/",
+          "score": 8,
+          "partial": false,
+          "note": "Email forwarding and custom-address management with account options."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "keyless-ssl",
+      "name": "Keyless SSL",
+      "purpose": "Terminate TLS at the edge while keeping signing keys under separate control.",
+      "url": "https://www.cloudflare.com/products/keyless-ssl/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "F5 BIG-IP with Network HSM",
+          "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/f5-platforms-fips-administration/network-hsm-overview.html",
+          "score": 8,
+          "partial": true,
+          "note": "Keep keys in an external hardware security module. Operate your own TLS edge."
+        },
+        {
+          "name": "Envoy Private Key Providers",
+          "url": "https://www.envoyproxy.io/docs/envoy/latest/api-v3/extensions/transport_sockets/tls/v3/common.proto",
+          "score": 8,
+          "partial": true,
+          "note": "Externalize private-key operations through an extension. Operate the edge and key service."
+        },
+        {
+          "name": "NGINX OpenSSL Provider Keys",
+          "url": "https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_certificate_key",
+          "score": 7,
+          "partial": true,
+          "note": "Use supported provider-backed key identifiers. Build and manage signing infrastructure."
+        },
+        {
+          "name": "Apache mod_ssl",
+          "url": "https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslcertificatekeyfile",
+          "score": 7,
+          "partial": true,
+          "note": "Use an appropriate key provider or token at your own TLS edge."
+        },
+        {
+          "name": "AWS ACM with CloudFront",
+          "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cnames-and-https-requirements.html",
+          "score": 5,
+          "partial": true,
+          "note": "Managed certificate keys and TLS termination. Use only if AWS key custody is acceptable."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "load-balancing",
+      "name": "Load Balancing",
+      "purpose": "Distribute traffic across origins and reroute around failed endpoints.",
+      "url": "https://www.cloudflare.com/products/load-balancing/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "IBM NS1 Connect",
+          "url": "https://www.ibm.com/products/ns1-connect",
+          "score": 9,
+          "partial": false,
+          "note": "Health-aware DNS traffic steering across clouds."
+        },
+        {
+          "name": "AWS Elastic Load Balancing",
+          "url": "https://aws.amazon.com/elasticloadbalancing/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed regional application and network balancing. Add Route 53 for global steering."
+        },
+        {
+          "name": "Azure Front Door",
+          "url": "https://azure.microsoft.com/en-us/products/frontdoor",
+          "score": 8,
+          "partial": false,
+          "note": "Global HTTP load balancing with health probes and origin failover."
+        },
+        {
+          "name": "Google Cloud Load Balancing",
+          "url": "https://cloud.google.com/load-balancing",
+          "score": 8,
+          "partial": false,
+          "note": "Managed global application load balancing and regional network options."
+        },
+        {
+          "name": "HAProxy",
+          "url": "https://www.haproxy.org/",
+          "score": 8,
+          "partial": false,
+          "note": "Self-managed L4 and L7 balancing with health checks. Design global failover separately."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "log-explorer",
+      "name": "Log Explorer",
+      "purpose": "Store, query and investigate operational logs.",
+      "url": "https://www.cloudflare.com/products/log-explorer/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Grafana Cloud Logs",
+          "url": "https://grafana.com/products/cloud/logs/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed Loki with log querying and related Grafana dashboards."
+        },
+        {
+          "name": "Datadog Log Management",
+          "url": "https://www.datadoghq.com/product/log-management/",
+          "score": 9,
+          "partial": false,
+          "note": "Central ingestion, search and correlation with other telemetry."
+        },
+        {
+          "name": "Axiom",
+          "url": "https://axiom.co/",
+          "score": 8,
+          "partial": false,
+          "note": "Structured event storage and high-cardinality querying."
+        },
+        {
+          "name": "Better Stack",
+          "url": "https://betterstack.com/logs",
+          "score": 8,
+          "partial": false,
+          "note": "Hosted log search with integrations and alerting."
+        },
+        {
+          "name": "Elastic Observability",
+          "url": "https://www.elastic.co/observability",
+          "score": 8,
+          "partial": false,
+          "note": "Search and correlate logs with a managed or self-operated stack."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "network-flow",
+      "name": "Network Flow",
+      "purpose": "Analyze network traffic using flow records and related telemetry.",
+      "url": "https://www.cloudflare.com/products/network-flow/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Kentik",
+          "url": "https://www.kentik.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Flow analytics and traffic visibility across network environments."
+        },
+        {
+          "name": "ElastiFlow",
+          "url": "https://www.elastiflow.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Collect and enrich NetFlow, sFlow and IPFIX data."
+        },
+        {
+          "name": "Plixer Scrutinizer",
+          "url": "https://www.plixer.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Flow-based network traffic analysis and visibility."
+        },
+        {
+          "name": "Datadog Network Device Monitoring",
+          "url": "https://docs.datadoghq.com/network_monitoring/netflow/",
+          "score": 8,
+          "partial": false,
+          "note": "Unified network device telemetry. Review integration with the flows you export."
+        },
+        {
+          "name": "AWS VPC Flow Logs",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html",
+          "score": 7,
+          "partial": true,
+          "note": "Capture AWS network flow data. Add a query backend for investigations."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "network-interconnect",
+      "name": "Network Interconnect",
+      "purpose": "Private physical or virtual connections between sites, clouds and network services.",
+      "url": "https://www.cloudflare.com/products/network-interconnect/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Equinix Fabric",
+          "url": "https://docs.equinix.com/fabric/",
+          "score": 9,
+          "partial": false,
+          "note": "Virtual private interconnection across colocation and cloud providers."
+        },
+        {
+          "name": "Megaport",
+          "url": "https://www.megaport.com/",
+          "score": 9,
+          "partial": false,
+          "note": "On-demand private connectivity to supported cloud and network providers."
+        },
+        {
+          "name": "PacketFabric",
+          "url": "https://packetfabric.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Network-as-a-service with private cloud connectivity."
+        },
+        {
+          "name": "AWS Direct Connect",
+          "url": "https://aws.amazon.com/directconnect/",
+          "score": 8,
+          "partial": false,
+          "note": "Dedicated or partner-delivered private AWS connectivity."
+        },
+        {
+          "name": "Google Cloud Interconnect",
+          "url": "https://cloud.google.com/network-connectivity/docs/interconnect",
+          "score": 8,
+          "partial": false,
+          "note": "Dedicated and partner paths to Google Cloud networks."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "page-shield",
+      "name": "Page Shield",
+      "purpose": "Cloudflare's client-side security offering for third-party scripts and browser-side activity.",
+      "url": "https://www.cloudflare.com/products/page-shield/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Jscrambler",
+          "url": "https://jscrambler.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Client-side script visibility and security policy enforcement."
+        },
+        {
+          "name": "Reflectiz",
+          "url": "https://www.reflectiz.com/",
+          "score": 9,
+          "partial": false,
+          "note": "External monitoring of browser-side third parties and data exposure."
+        },
+        {
+          "name": "Akamai Client-Side Protection & Compliance",
+          "url": "https://techdocs.akamai.com/cloud-security/docs/page-integrity-manager",
+          "score": 8,
+          "partial": false,
+          "note": "Script monitoring and policy controls for sensitive pages."
+        },
+        {
+          "name": "HUMAN Client-Side Defense",
+          "url": "https://docs.humansecurity.com/applications/cd-introduction",
+          "score": 8,
+          "partial": false,
+          "note": "Inventory and guardrails for third-party browser scripts."
+        },
+        {
+          "name": "Source Defense",
+          "url": "https://sourcedefense.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Client-side script controls focused on sensitive user data."
+        }
+      ],
+      "same_ranking_as": "client-side-security"
+    },
+    {
+      "slug": "rdp",
+      "name": "RDP",
+      "purpose": "Secure remote desktop access without directly publishing an RDP server.",
+      "url": "https://www.cloudflare.com/products/rdp/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Microsoft Remote Desktop Gateway",
+          "url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-plan-access-from-anywhere",
+          "score": 9,
+          "partial": false,
+          "note": "Policy-controlled Windows RDP over HTTPS using a self-operated gateway."
+        },
+        {
+          "name": "Apache Guacamole",
+          "url": "https://guacamole.apache.org/",
+          "score": 9,
+          "partial": false,
+          "note": "Clientless access to RDP sessions through a browser gateway."
+        },
+        {
+          "name": "Teleport Windows Desktop Access",
+          "url": "https://goteleport.com/docs/enroll-resources/desktop-access/",
+          "score": 8,
+          "partial": false,
+          "note": "Identity-aware desktop access and auditing."
+        },
+        {
+          "name": "Tailscale",
+          "url": "https://tailscale.com/kb/1095/secure-rdp-windows",
+          "score": 8,
+          "partial": false,
+          "note": "Restrict RDP to a private mesh with device identity."
+        },
+        {
+          "name": "BeyondTrust Privileged Remote Access",
+          "url": "https://www.beyondtrust.com/products/privileged-remote-access",
+          "score": 8,
+          "partial": false,
+          "note": "Enterprise remote access with auditing and privileged access controls."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "spectrum",
+      "name": "Spectrum",
+      "purpose": "Protect and proxy non-HTTP TCP or UDP services.",
+      "url": "https://www.cloudflare.com/products/spectrum/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Akamai IP Accelerator",
+          "url": "https://www.akamai.com/products/ip-accelerator",
+          "score": 9,
+          "partial": false,
+          "note": "Managed delivery and acceleration for supported IP traffic."
+        },
+        {
+          "name": "AWS Global Accelerator",
+          "url": "https://aws.amazon.com/global-accelerator/",
+          "score": 8,
+          "partial": false,
+          "note": "Anycast TCP and UDP acceleration to AWS endpoints with AWS network protections."
+        },
+        {
+          "name": "Gcore DDoS Protection",
+          "url": "https://gcore.com/ddos-protection",
+          "score": 8,
+          "partial": false,
+          "note": "Protected network delivery. Confirm the proxy mode for each protocol and port."
+        },
+        {
+          "name": "F5 Distributed Cloud DDoS Mitigation",
+          "url": "https://docs.cloud.f5.com/docs-v2/ddos-and-transit-services/how-tos/network-firewall/l3l4-ddos-mitigation",
+          "score": 8,
+          "partial": false,
+          "note": "Protect network services through cloud scrubbing. Confirm routing and proxy needs."
+        },
+        {
+          "name": "OVHcloud Anti-DDoS",
+          "url": "https://www.ovhcloud.com/en/security/anti-ddos/",
+          "score": 7,
+          "partial": true,
+          "note": "Network-layer defense for OVHcloud infrastructure. Moving the origin may be necessary."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "spectrum-for-minecraft",
+      "name": "Spectrum for Minecraft",
+      "purpose": "Protect Minecraft servers while keeping game traffic reachable.",
+      "url": "https://www.cloudflare.com/products/spectrum-for-minecraft/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "TCPShield",
+          "url": "https://docs.tcpshield.com/premium-features/cloudflare-network",
+          "score": 9,
+          "partial": false,
+          "note": "Minecraft-oriented reverse proxy. Use its default network to avoid the optional Cloudflare Spectrum integration."
+        },
+        {
+          "name": "NeoProtect",
+          "url": "https://neoprotect.net/",
+          "score": 9,
+          "partial": false,
+          "note": "Minecraft-focused DDoS protection and proxying."
+        },
+        {
+          "name": "Cosmic Guard",
+          "url": "https://cosmicguard.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Infrastructure protection and game traffic filtering. Confirm off-network coverage."
+        },
+        {
+          "name": "Gcore DDoS Protection",
+          "url": "https://gcore.com/ddos-protection",
+          "score": 8,
+          "partial": false,
+          "note": "Network mitigation for game traffic. Verify protocol filtering and origin setup."
+        },
+        {
+          "name": "OVHcloud GAME DDoS Protection",
+          "url": "https://www.ovhcloud.com/en/bare-metal/game/",
+          "score": 7,
+          "partial": true,
+          "note": "Game traffic protection for supported hosted hardware."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "turn-sfu",
+      "name": "TURN / SFU",
+      "purpose": "Relay WebRTC traffic and selectively forward real-time media streams.",
+      "url": "https://www.cloudflare.com/products/turn-sfu/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "LiveKit Cloud",
+          "url": "https://livekit.io/cloud",
+          "score": 9,
+          "partial": false,
+          "note": "Managed media server with WebRTC transport and TURN support."
+        },
+        {
+          "name": "Daily",
+          "url": "https://www.daily.co/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed real-time transport, rooms and SDKs. Use its call and media APIs."
+        },
+        {
+          "name": "Agora RTC",
+          "url": "https://www.agora.io/en/products/video-call/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed real-time audio and video infrastructure via Agora SDKs."
+        },
+        {
+          "name": "Metered TURN",
+          "url": "https://www.metered.ca/stun-turn",
+          "score": 8,
+          "partial": true,
+          "note": "Managed TURN and STUN. Pair with an SFU for group media forwarding."
+        },
+        {
+          "name": "mediasoup and coturn",
+          "url": "https://mediasoup.org/",
+          "score": 7,
+          "partial": true,
+          "note": "Operate an SFU and pair it with coturn for relay. Bring signaling and capacity management."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "waiting-room",
+      "name": "Waiting Room",
+      "purpose": "Queue visitors before they reach a site during sudden demand spikes.",
+      "url": "https://www.cloudflare.com/products/waiting-room/",
+      "category": "network",
+      "alternatives": [
+        {
+          "name": "Queue-it",
+          "url": "https://queue-it.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Hosted virtual waiting room with integration options for high-demand events."
+        },
+        {
+          "name": "CrowdHandler",
+          "url": "https://www.crowdhandler.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed waiting rooms with configurable traffic admission."
+        },
+        {
+          "name": "Akamai Visitor Prioritization",
+          "url": "https://techdocs.akamai.com/cloudlets/docs/what-visitor-prioritization",
+          "score": 8,
+          "partial": false,
+          "note": "Traffic admission and queue controls within Akamai delivery."
+        },
+        {
+          "name": "Queue-Fair",
+          "url": "https://queue-fair.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Hosted virtual waiting room with multiple integration options."
+        },
+        {
+          "name": "AWS Virtual Waiting Room",
+          "url": "https://aws.amazon.com/solutions/implementations/virtual-waiting-room-on-aws/",
+          "score": 7,
+          "partial": true,
+          "note": "Deployable reference solution. Own integration and operations."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "access",
+      "name": "Access",
+      "purpose": "Identity-aware access to private applications and services.",
+      "url": "https://www.cloudflare.com/products/access/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Twingate",
+          "url": "https://www.twingate.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Identity-based private resource access with lightweight connectors."
+        },
+        {
+          "name": "Zscaler Private Access",
+          "url": "https://www.zscaler.com/products-and-solutions/zscaler-private-access",
+          "score": 9,
+          "partial": false,
+          "note": "Enterprise application access with identity and posture policies."
+        },
+        {
+          "name": "Tailscale",
+          "url": "https://tailscale.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Private mesh with ACLs and device identity. Web-app access patterns differ."
+        },
+        {
+          "name": "Pomerium",
+          "url": "https://www.pomerium.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Identity-aware application proxy with a self-hostable option."
+        },
+        {
+          "name": "Teleport",
+          "url": "https://goteleport.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Auditable access to applications and infrastructure with short-lived identity."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "ai-security-for-apps",
+      "name": "AI Security for Apps",
+      "purpose": "Inspect AI application inputs and outputs and enforce safety policies.",
+      "url": "https://www.cloudflare.com/products/ai-security-for-apps/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Akamai Firewall for AI",
+          "url": "https://techdocs.akamai.com/cloud-security/docs/protect-your-ai-apps",
+          "score": 9,
+          "partial": false,
+          "note": "Managed security controls designed for AI application traffic."
+        },
+        {
+          "name": "Lakera Guard",
+          "url": "https://www.lakera.ai/lakera-guard",
+          "score": 9,
+          "partial": false,
+          "note": "API-based detection and policies for risky AI inputs."
+        },
+        {
+          "name": "Amazon Bedrock Guardrails",
+          "url": "https://aws.amazon.com/bedrock/guardrails/",
+          "score": 8,
+          "partial": false,
+          "note": "Input and output policy enforcement with Bedrock integration."
+        },
+        {
+          "name": "Google Cloud Model Armor",
+          "url": "https://cloud.google.com/security/products/model-armor",
+          "score": 8,
+          "partial": false,
+          "note": "Managed filtering of prompts and model responses."
+        },
+        {
+          "name": "NVIDIA NeMo Guardrails",
+          "url": "https://docs.nvidia.com/nemo/guardrails/latest/index.html",
+          "score": 7,
+          "partial": true,
+          "note": "Programmable guardrails integrated into the application stack."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "browser-isolation",
+      "name": "Browser Isolation",
+      "purpose": "Open risky web content in an isolated environment to protect endpoints.",
+      "url": "https://www.cloudflare.com/products/browser-isolation/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Menlo Security",
+          "url": "https://www.menlosecurity.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Cloud-delivered browser isolation and browser security controls."
+        },
+        {
+          "name": "Zscaler Zero Trust Browser",
+          "url": "https://help.zscaler.com/zia/about-cloud-browser-isolation",
+          "score": 9,
+          "partial": false,
+          "note": "Remote browser rendering integrated into Zscaler policies."
+        },
+        {
+          "name": "Netskope Remote Browser Isolation",
+          "url": "https://www.netskope.com/products/remote-browser-isolation",
+          "score": 8,
+          "partial": false,
+          "note": "Isolation managed through Netskope security policy."
+        },
+        {
+          "name": "Proofpoint Browser Isolation",
+          "url": "https://www.proofpoint.com/us/legal/trust/browser-email-and-tap-url-isolation",
+          "score": 8,
+          "partial": false,
+          "note": "Isolate risky websites and links from supported email and browser workflows."
+        },
+        {
+          "name": "Kasm Workspaces",
+          "url": "https://www.kasmweb.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Containerized remote browsers and workspaces with self-hosting available."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "casb",
+      "name": "CASB",
+      "purpose": "Discover SaaS use and protect data and accounts across cloud applications.",
+      "url": "https://www.cloudflare.com/products/casb/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Netskope CASB",
+          "url": "https://www.netskope.com/products/casb",
+          "score": 9,
+          "partial": false,
+          "note": "Inline and API-based SaaS visibility and controls."
+        },
+        {
+          "name": "Microsoft Defender for Cloud Apps",
+          "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-cloud-apps",
+          "score": 9,
+          "partial": false,
+          "note": "SaaS discovery, app governance and Microsoft security integration."
+        },
+        {
+          "name": "Zscaler CASB",
+          "url": "https://www.zscaler.com/products-and-solutions/cloud-access-security-broker-casb",
+          "score": 8,
+          "partial": false,
+          "note": "Cloud application discovery and policy enforcement."
+        },
+        {
+          "name": "Palo Alto Next-Generation CASB",
+          "url": "https://docs.paloaltonetworks.com/next-gen-casb",
+          "score": 8,
+          "partial": false,
+          "note": "Inline and API-based SaaS protections within the Prisma platform."
+        },
+        {
+          "name": "Skyhigh CASB",
+          "url": "https://www.skyhighsecurity.com/products/cloud-access-security-broker.html",
+          "score": 8,
+          "partial": false,
+          "note": "Visibility and policy controls across managed and unmanaged cloud apps."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "dlp",
+      "name": "Data Loss Prevention",
+      "purpose": "Detect sensitive data and enforce handling policies in web and SaaS traffic.",
+      "url": "https://www.cloudflare.com/products/dlp/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Netskope DLP",
+          "url": "https://www.netskope.com/products/data-loss-prevention",
+          "score": 9,
+          "partial": false,
+          "note": "Policy-driven data protection across web, SaaS and cloud traffic."
+        },
+        {
+          "name": "Zscaler DLP",
+          "url": "https://www.zscaler.com/products-and-solutions/data-loss-prevention",
+          "score": 9,
+          "partial": false,
+          "note": "Cloud-delivered inspection and data protection workflows."
+        },
+        {
+          "name": "Microsoft Purview DLP",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp",
+          "score": 8,
+          "partial": false,
+          "note": "Sensitive-data policies across supported Microsoft 365 and endpoint surfaces."
+        },
+        {
+          "name": "Forcepoint DLP",
+          "url": "https://www.forcepoint.com/product/dlp-data-loss-prevention",
+          "score": 8,
+          "partial": false,
+          "note": "Enterprise DLP with data discovery and control across channels."
+        },
+        {
+          "name": "Palo Alto Enterprise DLP",
+          "url": "https://docs.paloaltonetworks.com/enterprise-dlp/getting-started/about-enterprise-data-loss-prevention",
+          "score": 8,
+          "partial": false,
+          "note": "Content inspection and classification integrated into Palo Alto enforcement points."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "email-security",
+      "name": "Email Security",
+      "purpose": "Protect organizations from phishing, business email compromise and malicious email.",
+      "url": "https://www.cloudflare.com/products/email-security/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Abnormal AI",
+          "url": "https://abnormal.ai/",
+          "score": 9,
+          "partial": false,
+          "note": "API-based behavioral detection for cloud email."
+        },
+        {
+          "name": "Proofpoint Email Protection",
+          "url": "https://www.proofpoint.com/us/products/email-protection",
+          "score": 9,
+          "partial": false,
+          "note": "Enterprise email threat detection and policy controls."
+        },
+        {
+          "name": "Mimecast Email Security",
+          "url": "https://www.mimecast.com/products/email-security/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed inbound and outbound email protections."
+        },
+        {
+          "name": "Microsoft Defender for Office 365",
+          "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-office-365",
+          "score": 8,
+          "partial": false,
+          "note": "Email and collaboration protection in Microsoft 365."
+        },
+        {
+          "name": "Check Point Harmony Email & Collaboration",
+          "url": "https://www.checkpoint.com/harmony/email-security/",
+          "score": 8,
+          "partial": false,
+          "note": "API-based protection of cloud mail and collaboration apps."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "gateway",
+      "name": "Gateway",
+      "purpose": "Apply DNS, network and web filtering policies to user traffic.",
+      "url": "https://www.cloudflare.com/products/gateway/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Zscaler Internet Access",
+          "url": "https://www.zscaler.com/products-and-solutions/zscaler-internet-access",
+          "score": 9,
+          "partial": false,
+          "note": "Cloud-delivered inspection and policy for internet and SaaS traffic."
+        },
+        {
+          "name": "Netskope Next Gen SWG",
+          "url": "https://www.netskope.com/products/next-gen-swg",
+          "score": 9,
+          "partial": false,
+          "note": "Web and SaaS security controls with detailed application policy."
+        },
+        {
+          "name": "Cisco Secure Access",
+          "url": "https://www.cisco.com/site/us/en/products/security/secure-access/index.html",
+          "score": 8,
+          "partial": false,
+          "note": "SSE platform with web gateway and DNS security capabilities."
+        },
+        {
+          "name": "Palo Alto Prisma Access",
+          "url": "https://docs.paloaltonetworks.com/prisma-access/administration/prisma-access-overview",
+          "score": 8,
+          "partial": false,
+          "note": "Cloud SWG and network security integrated into Prisma policy."
+        },
+        {
+          "name": "iboss Zero Trust SSE",
+          "url": "https://www.iboss.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Web access and security inspection through a cloud gateway."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "mesh",
+      "name": "Mesh",
+      "purpose": "Connect devices, services and agent workloads across a private network.",
+      "url": "https://www.cloudflare.com/products/mesh/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Tailscale",
+          "url": "https://tailscale.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed WireGuard-based mesh with identity controls and subnet routing."
+        },
+        {
+          "name": "NetBird",
+          "url": "https://netbird.io/",
+          "score": 9,
+          "partial": false,
+          "note": "WireGuard mesh with managed and self-hosted control planes."
+        },
+        {
+          "name": "ZeroTier",
+          "url": "https://www.zerotier.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Virtual networking across hosts, sites and supported appliances."
+        },
+        {
+          "name": "Nebula",
+          "url": "https://github.com/slackhq/nebula",
+          "score": 8,
+          "partial": false,
+          "note": "Self-hosted encrypted overlay with certificates and lighthouse discovery."
+        },
+        {
+          "name": "Headscale",
+          "url": "https://headscale.net/",
+          "score": 8,
+          "partial": false,
+          "note": "Self-hosted control server for Tailscale clients. Check compatibility with managed-only features."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "secure-web-gateway",
+      "name": "Secure Web Gateway",
+      "purpose": "Inspect browsing traffic and enforce outbound web policies.",
+      "url": "https://www.cloudflare.com/products/secure-web-gateway/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Zscaler Internet Access",
+          "url": "https://www.zscaler.com/products-and-solutions/zscaler-internet-access",
+          "score": 9,
+          "partial": false,
+          "note": "Cloud-delivered inspection and policy for internet and SaaS traffic."
+        },
+        {
+          "name": "Netskope Next Gen SWG",
+          "url": "https://www.netskope.com/products/next-gen-swg",
+          "score": 9,
+          "partial": false,
+          "note": "Web and SaaS security controls with detailed application policy."
+        },
+        {
+          "name": "Cisco Secure Access",
+          "url": "https://www.cisco.com/site/us/en/products/security/secure-access/index.html",
+          "score": 8,
+          "partial": false,
+          "note": "SSE platform with web gateway and DNS security capabilities."
+        },
+        {
+          "name": "Palo Alto Prisma Access",
+          "url": "https://docs.paloaltonetworks.com/prisma-access/administration/prisma-access-overview",
+          "score": 8,
+          "partial": false,
+          "note": "Cloud SWG and network security integrated into Prisma policy."
+        },
+        {
+          "name": "iboss Zero Trust SSE",
+          "url": "https://www.iboss.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Web access and security inspection through a cloud gateway."
+        }
+      ],
+      "same_ranking_as": "gateway"
+    },
+    {
+      "slug": "wan",
+      "name": "WAN",
+      "purpose": "Link branch offices, data centers and clouds using managed WAN or SD-WAN.",
+      "url": "https://www.cloudflare.com/products/wan/",
+      "category": "sase",
+      "alternatives": [
+        {
+          "name": "Cato SASE Cloud",
+          "url": "https://www.catonetworks.com/platform/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed global network and SD-WAN with integrated security."
+        },
+        {
+          "name": "Versa Secure SD-WAN",
+          "url": "https://versa-networks.com/products/sd-wan/",
+          "score": 9,
+          "partial": false,
+          "note": "Software-defined WAN with integrated routing and security options."
+        },
+        {
+          "name": "Fortinet Secure SD-WAN",
+          "url": "https://www.fortinet.com/products/sd-wan",
+          "score": 8,
+          "partial": false,
+          "note": "Branch SD-WAN integrated into FortiGate appliances and policies."
+        },
+        {
+          "name": "Cisco Catalyst SD-WAN",
+          "url": "https://www.cisco.com/site/us/en/solutions/networking/sdwan/catalyst/index.html",
+          "score": 8,
+          "partial": false,
+          "note": "Centralized management and branch connectivity for Cisco networks."
+        },
+        {
+          "name": "Aryaka",
+          "url": "https://www.aryaka.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed WAN with a private backbone and security services."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "registrar",
+      "name": "Registrar",
+      "purpose": "Register, transfer and renew domain names.",
+      "url": "https://developers.cloudflare.com/registrar/",
+      "category": "additional",
+      "alternatives": [
+        {
+          "name": "Porkbun",
+          "url": "https://porkbun.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Developer-friendly registrar with DNS and domain management."
+        },
+        {
+          "name": "Spaceship",
+          "url": "https://www.spaceship.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Registrar with DNS tooling and broad domain selection."
+        },
+        {
+          "name": "Namecheap",
+          "url": "https://www.namecheap.com/domains/",
+          "score": 8,
+          "partial": false,
+          "note": "Broad registrar catalog with transfers and DNS management."
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Domain registration with bulk portfolio tooling."
+        },
+        {
+          "name": "Gandi",
+          "url": "https://www.gandi.net/en",
+          "score": 8,
+          "partial": false,
+          "note": "Registrar with a wide TLD catalog. Compare renewal terms by extension."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "cloudflare-tunnel",
+      "name": "Cloudflare Tunnel",
+      "purpose": "Publish or privately reach origins using outbound-only connections.",
+      "url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+      "category": "additional",
+      "alternatives": [
+        {
+          "name": "ngrok",
+          "url": "https://ngrok.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed outbound tunnels for public endpoints with traffic policies."
+        },
+        {
+          "name": "Tailscale Funnel and Serve",
+          "url": "https://tailscale.com/kb/1223/funnel",
+          "score": 9,
+          "partial": false,
+          "note": "Public ingress or private access through Tailscale. Check protocol and domain requirements."
+        },
+        {
+          "name": "Pangolin",
+          "url": "https://pangolin.net/",
+          "score": 8,
+          "partial": false,
+          "note": "Identity-aware tunneling and reverse proxy with self-hosting."
+        },
+        {
+          "name": "zrok",
+          "url": "https://zrok.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Public and private sharing backed by OpenZiti."
+        },
+        {
+          "name": "FRP",
+          "url": "https://github.com/fatedier/frp",
+          "score": 7,
+          "partial": true,
+          "note": "Self-hosted reverse tunnel. Run the public relay and build access policies."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "cloudflare-one",
+      "name": "Cloudflare One",
+      "purpose": "Consolidated WAN, private access and security service edge.",
+      "url": "https://developers.cloudflare.com/cloudflare-one/",
+      "category": "additional",
+      "alternatives": [
+        {
+          "name": "Cato SASE Cloud",
+          "url": "https://www.catonetworks.com/platform/",
+          "score": 9,
+          "partial": false,
+          "note": "Unified SD-WAN, private access and cloud security."
+        },
+        {
+          "name": "Netskope One",
+          "url": "https://www.netskope.com/platform",
+          "score": 9,
+          "partial": false,
+          "note": "Combined security service edge and networking capabilities."
+        },
+        {
+          "name": "Zscaler Zero Trust Exchange",
+          "url": "https://www.zscaler.com/platform/zero-trust-exchange",
+          "score": 8,
+          "partial": false,
+          "note": "Cloud-delivered security and private access. Map branch connectivity requirements."
+        },
+        {
+          "name": "Palo Alto Prisma SASE",
+          "url": "https://www.paloaltonetworks.com/sase",
+          "score": 8,
+          "partial": false,
+          "note": "Managed security service edge and SD-WAN integration."
+        },
+        {
+          "name": "Fortinet Unified SASE",
+          "url": "https://www.fortinet.com/products/sase",
+          "score": 8,
+          "partial": false,
+          "note": "Cloud security combined with Fortinet endpoint and network controls."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "public-dns",
+      "name": "1.1.1.1",
+      "purpose": "Public recursive DNS with encrypted transport options.",
+      "url": "https://one.one.one.one/",
+      "category": "additional",
+      "alternatives": [
+        {
+          "name": "Quad9",
+          "url": "https://quad9.net/",
+          "score": 9,
+          "partial": false,
+          "note": "Public encrypted DNS with a security-filtering resolver."
+        },
+        {
+          "name": "Google Public DNS",
+          "url": "https://developers.google.com/speed/public-dns",
+          "score": 9,
+          "partial": false,
+          "note": "Global public resolver supporting encrypted DNS clients."
+        },
+        {
+          "name": "NextDNS",
+          "url": "https://nextdns.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Hosted encrypted DNS with configurable privacy and filtering policies."
+        },
+        {
+          "name": "AdGuard DNS",
+          "url": "https://adguard-dns.io/",
+          "score": 8,
+          "partial": false,
+          "note": "Public and personalized encrypted resolvers with filtering choices."
+        },
+        {
+          "name": "DNS4EU",
+          "url": "https://www.joindns4.eu/",
+          "score": 8,
+          "partial": false,
+          "note": "European public recursive DNS with several filtering profiles."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "warp",
+      "name": "WARP",
+      "purpose": "Consumer client that routes device traffic through a managed encrypted network.",
+      "url": "https://developers.cloudflare.com/warp-client/",
+      "category": "additional",
+      "alternatives": [
+        {
+          "name": "Mullvad VPN",
+          "url": "https://mullvad.net/",
+          "score": 9,
+          "partial": false,
+          "note": "Privacy-focused VPN with device apps and WireGuard transport."
+        },
+        {
+          "name": "Proton VPN",
+          "url": "https://protonvpn.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Consumer VPN with broad client coverage and privacy features."
+        },
+        {
+          "name": "IVPN",
+          "url": "https://www.ivpn.net/",
+          "score": 8,
+          "partial": false,
+          "note": "Consumer VPN with WireGuard and traffic protection options."
+        },
+        {
+          "name": "Windscribe",
+          "url": "https://windscribe.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Client apps with managed tunnels and configurable filtering."
+        },
+        {
+          "name": "Tailscale Exit Nodes",
+          "url": "https://tailscale.com/kb/1103/exit-nodes",
+          "score": 7,
+          "partial": true,
+          "note": "Route traffic through a configurable node. Provide or select an exit node."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "web-analytics",
+      "name": "Web Analytics",
+      "purpose": "Collect page views and site performance with a lightweight web analytics tool.",
+      "url": "https://developers.cloudflare.com/web-analytics/",
+      "category": "additional",
+      "alternatives": [
+        {
+          "name": "Plausible",
+          "url": "https://plausible.io/docs",
+          "score": 9,
+          "partial": false,
+          "note": "Lightweight, privacy-oriented web analytics with a simple dashboard."
+        },
+        {
+          "name": "Fathom Analytics",
+          "url": "https://usefathom.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Hosted web analytics with simple reporting and conversion events."
+        },
+        {
+          "name": "Umami",
+          "url": "https://umami.is/",
+          "score": 8,
+          "partial": false,
+          "note": "Hosted or self-hosted web analytics with event tracking."
+        },
+        {
+          "name": "Simple Analytics",
+          "url": "https://docs.simpleanalytics.com/",
+          "score": 8,
+          "partial": false,
+          "note": "Hosted website analytics focused on privacy and ease of use."
+        },
+        {
+          "name": "Matomo",
+          "url": "https://matomo.org/",
+          "score": 8,
+          "partial": false,
+          "note": "Feature-rich hosted or self-hosted analytics. Review tracking configuration."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "secrets-store",
+      "name": "Secrets Store",
+      "purpose": "Keep application secrets encrypted with controlled access and reuse.",
+      "url": "https://developers.cloudflare.com/secrets-store/",
+      "category": "additional",
+      "alternatives": [
+        {
+          "name": "Doppler",
+          "url": "https://www.doppler.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed developer secrets with environment and deployment integrations."
+        },
+        {
+          "name": "Infisical",
+          "url": "https://infisical.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed or self-hosted secrets with identity and integration tooling."
+        },
+        {
+          "name": "AWS Secrets Manager",
+          "url": "https://aws.amazon.com/secrets-manager/",
+          "score": 8,
+          "partial": false,
+          "note": "Managed secrets, access controls and rotation integrated with AWS."
+        },
+        {
+          "name": "HashiCorp Vault",
+          "url": "https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault",
+          "score": 8,
+          "partial": false,
+          "note": "Flexible secrets and dynamic credentials with more operational setup."
+        },
+        {
+          "name": "Google Secret Manager",
+          "url": "https://cloud.google.com/security/products/secret-manager",
+          "score": 8,
+          "partial": false,
+          "note": "Managed versioned secrets and Google Cloud identity integration."
+        }
+      ],
+      "same_ranking_as": null
+    },
+    {
+      "slug": "zaraz",
+      "name": "Zaraz",
+      "purpose": "Manage and send third-party marketing and analytics events from a server-side layer.",
+      "url": "https://developers.cloudflare.com/zaraz/",
+      "category": "additional",
+      "alternatives": [
+        {
+          "name": "Google Tag Manager Server-Side",
+          "url": "https://developers.google.com/tag-platform/tag-manager/server-side",
+          "score": 9,
+          "partial": false,
+          "note": "Server-side tag containers with extensive tag support."
+        },
+        {
+          "name": "Addingwell",
+          "url": "https://www.addingwell.com/",
+          "score": 9,
+          "partial": false,
+          "note": "Managed service for hosting and operating server-side GTM."
+        },
+        {
+          "name": "Stape",
+          "url": "https://stape.io/helpdesk/documentation/sgtm",
+          "score": 8,
+          "partial": false,
+          "note": "Managed server-side tagging infrastructure and connectors."
+        },
+        {
+          "name": "Tealium EventStream",
+          "url": "https://docs.tealium.com/server-side/getting-started/eventstream-api-hub/introduction/",
+          "score": 8,
+          "partial": false,
+          "note": "Server-side event routing and enrichment for enterprise data collection."
+        },
+        {
+          "name": "Segment Connections",
+          "url": "https://www.twilio.com/en-us/products/connections",
+          "score": 8,
+          "partial": false,
+          "note": "Collect and route events to destinations. Migrate tag logic to its source and destination model."
+        }
+      ],
+      "same_ranking_as": null
+    }
+  ]
+}

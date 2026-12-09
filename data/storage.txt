@@ -1,0 +1,54 @@
+@ artifacts|Artifacts|API-managed, Git-compatible repositories for versioned files and artifacts.
+9|GitHub Repositories|https://docs.github.com/en/rest/repos|API-managed Git repositories with templates and permission controls.
+9|GitLab Repositories|https://docs.gitlab.com/api/projects/|Repository provisioning API and standard Git access.
+8|Gitea|https://docs.gitea.com/|Lightweight Git hosting and an API for operating your own service.
+8|Forgejo|https://forgejo.org/|Self-hosted Git forge with automation APIs and scoped tokens.
+7|Bitbucket Cloud|https://developer.atlassian.com/cloud/bitbucket/rest/|Git repository APIs with Atlassian workspace administration.
+@ data-platform|Basin|Data ingestion, Iceberg table catalog and analytics query services.
+9|Databricks Data Intelligence Platform|https://www.databricks.com/product/data-intelligence-platform|Data ingestion, a governance catalog and managed SQL in one platform.
+9|Snowflake Iceberg Tables|https://docs.snowflake.com/en/user-guide/tables-iceberg|Managed analytics and Iceberg table integration. Select ingestion separately.
+8|AWS S3 Tables and Athena|https://aws.amazon.com/s3/features/tables/|Managed Iceberg storage and catalog integration. Add Athena for SQL and an ingestion service.
+8|Google BigLake|https://cloud.google.com/biglake|Iceberg-oriented data lake tooling with BigQuery integration.
+8|Dremio|https://www.dremio.com/platform/|SQL query engine and lakehouse catalog. Plan ingestion and storage separately.
+@ cache-reserve|Cache Reserve|Persistent upstream caching that reduces requests to the origin.
+9|bunny.net Perma-Cache|https://docs.bunny.net/cdn/perma-cache|Persistent storage-backed cache within Bunny CDN.
+8~|AWS CloudFront Origin Shield|https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/origin-shield.html|Consolidates cache misses before contacting origin. Retention follows CDN caching behavior.
+8~|Fastly Shielding|https://www.fastly.com/documentation/guides/concepts/shielding/|A designated cache layer reduces origin fetches. Eviction remains possible.
+8~|Akamai Tiered Distribution|https://techdocs.akamai.com/property-mgr/docs/tiered-distribution|A mid-tier cache offloads origin requests. Verify retention for the workload.
+7~|Apache Traffic Server|https://trafficserver.apache.org/|Run a disk-backed caching proxy and manage its own capacity and availability.
+@ d1|D1|Managed relational SQL with SQLite semantics and a serverless access model.
+9|Turso|https://turso.tech/|SQLite-compatible managed databases with an edge-friendly client.
+8~|Neon|https://neon.com/|Serverless Postgres with branching. Convert SQLite schema and queries.
+8~|Supabase Postgres|https://supabase.com/database|Managed Postgres and a data API. Migrate from SQLite and review connection handling.
+7~|PlanetScale|https://planetscale.com/|Managed relational databases with scaling tools. Requires a dialect and client migration.
+7~|PocketBase|https://pocketbase.io/|Self-hosted SQLite-backed application backend. Plan scaling, backups and availability.
+@ hyperdrive|Hyperdrive|Connection pooling and optional query acceleration for remote databases.
+9|Prisma Accelerate|https://www.prisma.io/data-platform/accelerate|Managed pooling and caching for supported Prisma workloads.
+8~|Amazon RDS Proxy|https://aws.amazon.com/rds/proxy/|Managed connection pooling for supported AWS databases. Add caching separately.
+8~|PgBouncer|https://www.pgbouncer.org/|Direct Postgres pooling. Operate the pooler and add caching separately.
+8~|Supavisor|https://github.com/supabase/supavisor|Multi-tenant Postgres pooling. Managed use is tied to Supabase and other installs require operations.
+7~|ProxySQL|https://proxysql.com/|MySQL-oriented proxy with pooling and a query cache. Operate its infrastructure.
+@ k2|K2|Durable ordered event streaming with publication, consumption and replay.
+9|Confluent Cloud|https://www.confluent.io/confluent-cloud/|Managed Kafka with partition ordering and a connector ecosystem.
+9|Redpanda Cloud|https://www.redpanda.com/redpanda-cloud|Kafka-compatible managed event streams.
+8|Amazon MSK|https://aws.amazon.com/msk/|Managed Kafka with AWS integrations and a serverless option.
+8|Aiven for Apache Kafka|https://aiven.io/kafka|Managed Kafka on several clouds.
+8|Azure Event Hubs|https://azure.microsoft.com/en-us/products/event-hubs|Managed partitioned event streams with a Kafka endpoint.
+@ kv|KV|Managed, low-latency key-value reads for distributed applications.
+9|Upstash Redis|https://upstash.com/docs/redis/overall/getstarted|Serverless Redis API and globally replicated database options.
+8|Deno KV|https://docs.deno.com/deploy/kv/|Managed key-value storage on Deno Deploy. Review runtime and consistency semantics.
+8|Redis Cloud|https://redis.io/cloud/|Managed Redis with active-active deployment options.
+8|Amazon DynamoDB Global Tables|https://aws.amazon.com/dynamodb/global-tables/|Multi-region key-value access with DynamoDB data and capacity semantics.
+7|Google Cloud Bigtable|https://cloud.google.com/bigtable|Managed wide-column and key-value workloads. Suits larger datasets and throughput.
+@ queues|Queues|Reliable asynchronous messaging with retries and background consumers.
+9|Amazon SQS|https://aws.amazon.com/sqs/|Managed standard and FIFO queues with dead-letter support.
+9|Google Cloud Pub/Sub|https://cloud.google.com/pubsub|Managed event delivery with push and pull consumers.
+8|Azure Service Bus|https://azure.microsoft.com/en-us/products/service-bus|Managed queues and topics with dead lettering and ordering options.
+8|Upstash QStash|https://upstash.com/docs/qstash/overall/getstarted|HTTP push delivery, retries and scheduled messages.
+8|RabbitMQ|https://www.rabbitmq.com/|Flexible routing and broker queues. Run a cluster or use a managed host.
+@ r2|R2|S3-compatible object storage with a focus on low outbound transfer costs.
+9|Backblaze B2|https://www.backblaze.com/cloud-storage|S3-compatible storage with outbound transfer terms worth checking for your workload.
+9|Wasabi|https://wasabi.com/cloud-storage|S3-compatible storage. Check retention and acceptable-use terms.
+8|Tigris|https://www.tigrisdata.com/|S3-compatible object storage with global distribution.
+8~|Bunny Storage|https://bunny.net/storage/|Object storage paired with Bunny CDN. Confirm S3 API needs before migration.
+8|Amazon S3|https://aws.amazon.com/s3/|Broad API compatibility and ecosystem. Model outbound transfer separately.

@@ -1,0 +1,122 @@
+@ advanced-certificate-manager|Advanced Certificate Manager|Manage certificate issuance and lifecycle with custom names and deployment controls.
+9|Fastly TLS|https://www.fastly.com/documentation/guides/getting-started/domains/securing-domains/setting-up-tls-with-certificates-fastly-manages/|Hosted certificate issuance and certificate management for edge domains.
+9|AWS Certificate Manager|https://aws.amazon.com/certificate-manager/|Managed certificates and renewal for supported AWS services.
+8|Google Cloud Certificate Manager|https://cloud.google.com/certificate-manager|Certificate maps and managed issuance for Google Cloud load balancers.
+8|DigiCert Trust Lifecycle Manager|https://docs.digicert.com/en/trust-lifecycle-manager.html|Cross-environment certificate inventory and lifecycle automation.
+7~|cert-manager|https://cert-manager.io/|Automate certificates on Kubernetes. You operate the control plane and ingress.
+@ analytics|Analytics|Track web usage and infrastructure signals across delivered applications.
+9|Datadog|https://www.datadoghq.com/|Combine web experience, network, application and security telemetry.
+8~|Fastly Real-Time Analytics|https://www.fastly.com/documentation/reference/api/metrics-stats/realtime/|Direct edge-delivery metrics for Fastly traffic. Add web analytics as needed.
+8~|Grafana Cloud|https://grafana.com/products/cloud/|Build dashboards across logs, metrics and traces from connected sources.
+8~|CloudFront Monitoring|https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/monitoring-using-cloudwatch.html|CDN metrics and alarms in CloudWatch. Bring app instrumentation for user analytics.
+7~|Plausible|https://plausible.io/docs|Track web usage with a lightweight dashboard. Bring separate security telemetry.
+@ api-shield|API Shield|Discover, monitor and enforce security policies for public APIs.
+9|Akamai API Security|https://www.akamai.com/products/api-security|API discovery, posture and behavioral analysis. Evaluate perimeter enforcement separately.
+9|Salt Security|https://salt.security/|API discovery, context and runtime threat detection.
+8|F5 Distributed Cloud API Security|https://www.f5.com/products/distributed-cloud-services/api-security|API discovery and protection across distributed deployments.
+8|Wallarm|https://docs.wallarm.com/quickstart/getting-started/|API inventory, risk visibility and traffic protection.
+8~|Kong Gateway|https://konghq.com/products/kong-gateway|Compose authentication, schema validation and traffic policies. Add discovery and analytics as needed.
+@ argo-smart-routing|Argo Smart Routing|Improve performance by optimizing routes between the network edge and origin.
+9|Akamai SureRoute|https://techdocs.akamai.com/property-mgr/docs/sureroute-beh|Optimizes edge-to-origin paths for suitable origin traffic.
+8|Amazon Global Accelerator|https://aws.amazon.com/global-accelerator/|Routes from anycast addresses over the AWS backbone to supported endpoints.
+8|Azure Front Door|https://azure.microsoft.com/en-us/products/frontdoor|Global HTTP delivery and origin routing over Microsoft's network.
+8|Google Cloud Global Load Balancing|https://cloud.google.com/load-balancing|Global entry point with Google network transport and origin selection.
+7~|Fastly Origin Shielding|https://www.fastly.com/documentation/guides/concepts/shielding/|Reduce origin hops and requests with a shield region. Uses a configured shield location.
+@ cdn|CDN|Cache and deliver web content through a geographically distributed network.
+9|Fastly CDN|https://www.fastly.com/products/cdn|Programmable edge cache with instant purge and detailed controls.
+9|bunny.net CDN|https://bunny.net/cdn/|Straightforward CDN delivery with pull zones and origin controls.
+9|Amazon CloudFront|https://aws.amazon.com/cloudfront/|Global CDN with AWS origins and edge integrations.
+8|Akamai Ion|https://techdocs.akamai.com/delivery-mgr-rules/reference/accelerate-delivery-offload-origin-ion|Enterprise CDN and web performance optimization.
+8|Google Cloud CDN|https://cloud.google.com/cdn|Managed content caching integrated with Google's load-balancing stack.
+@ china-network|China Network|Serve users in mainland China from infrastructure intended for that market.
+9|Alibaba Cloud CDN|https://www.alibabacloud.com/product/cdn|Mainland China delivery through a regional cloud operator. Confirm ICP requirements.
+9|Tencent Cloud CDN|https://www.tencentcloud.com/products/cdn|CDN with mainland China service options and regional configuration.
+8|Huawei Cloud CDN|https://www.huaweicloud.com/intl/en-us/product/cdn.html|China and international CDN coverage. Confirm local onboarding.
+8|CDNetworks|https://www.cdnetworks.com/|Asia-focused delivery and China acceleration services.
+8|BaishanCloud|https://www.baishancloud.com/|CDN and edge services with a China footprint. Verify contracting and local coverage.
+@ custom-domain-protection|Custom Domain Protection|Protect high-value domains with registrar controls and registry lock.
+9|CSC Domain Security|https://www.cscdbs.com/en/solutions/registry-locks/|Enterprise registrar and domain portfolio protection.
+9|Markmonitor|https://www.markmonitor.com/|Corporate domain management with high-security registrar workflows.
+8|Com Laude|https://comlaude.com/|Corporate registrar and registry-lock options for eligible domains.
+8|Safenames|https://www.safenames.net/domain-names/domain-management|Corporate registrar and locking options. Confirm the process for each TLD.
+8|Gandi Corporate Services|https://news.gandi.net/en/2022/09/gandi-corporate-services-for-the-security-of-your-domain-names/|Corporate domain management with security options. Confirm registry-lock availability per TLD.
+@ ddos-for-web|DDoS for Web|Mitigate HTTP-layer floods at the edge before they reach web applications.
+9|Akamai App & API Protector|https://www.akamai.com/products/app-and-api-protector|Application-edge protections with web attack mitigation.
+9|AWS Shield with AWS WAF|https://aws.amazon.com/shield/|Protect supported AWS edge services and add WAF rules for HTTP-layer attacks.
+8|Google Cloud Armor|https://cloud.google.com/armor|Edge mitigation and adaptive protection for supported HTTP applications.
+8|Fastly DDoS Protection|https://www.fastly.com/products/ddos-protection|Automatic edge mitigation for websites and applications behind Fastly.
+8|Imperva DDoS Protection|https://www.imperva.com/products/ddos-protection/|Managed website and network DDoS options. Review website onboarding.
+@ dns|DNS|Host public authoritative DNS zones with a managed provider.
+9|Amazon Route 53|https://aws.amazon.com/route53/|Managed authoritative DNS with rich policy-based routing.
+9|IBM NS1 Connect|https://www.ibm.com/products/ns1-connect|Authoritative DNS with traffic steering and application-aware policies.
+8|DNS Made Easy|https://dnsmadeeasy.com/|Authoritative DNS with failover options and dedicated DNS tooling.
+8|Google Cloud DNS|https://cloud.google.com/dns|Managed public and private zones with Google Cloud integration.
+8|deSEC|https://desec.io/|Free managed DNS with DNSSEC and API automation.
+@ email-routing|Email Routing|Forward email sent to aliases on your domain into existing inboxes.
+9|ImprovMX|https://improvmx.com/|Domain aliases and forwarding built around existing inboxes.
+9|Forward Email|https://forwardemail.net/|Custom-domain forwarding with broader mailbox options.
+8|SimpleLogin|https://simplelogin.io/|Privacy aliases and custom domains with reply handling.
+8|addy.io|https://addy.io/|Alias forwarding with custom domains and privacy controls.
+8|Pobox at Fastmail|https://www.fastmail.com/pobox/|Email forwarding and custom-address management with account options.
+@ keyless-ssl|Keyless SSL|Terminate TLS at the edge while keeping signing keys under separate control.
+8~|F5 BIG-IP with Network HSM|https://techdocs.f5.com/en-us/bigip-14-0-0/f5-platforms-fips-administration/network-hsm-overview.html|Keep keys in an external hardware security module. Operate your own TLS edge.
+8~|Envoy Private Key Providers|https://www.envoyproxy.io/docs/envoy/latest/api-v3/extensions/transport_sockets/tls/v3/common.proto|Externalize private-key operations through an extension. Operate the edge and key service.
+7~|NGINX OpenSSL Provider Keys|https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_certificate_key|Use supported provider-backed key identifiers. Build and manage signing infrastructure.
+7~|Apache mod_ssl|https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslcertificatekeyfile|Use an appropriate key provider or token at your own TLS edge.
+5~|AWS ACM with CloudFront|https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cnames-and-https-requirements.html|Managed certificate keys and TLS termination. Use only if AWS key custody is acceptable.
+@ load-balancing|Load Balancing|Distribute traffic across origins and reroute around failed endpoints.
+9|IBM NS1 Connect|https://www.ibm.com/products/ns1-connect|Health-aware DNS traffic steering across clouds.
+9|AWS Elastic Load Balancing|https://aws.amazon.com/elasticloadbalancing/|Managed regional application and network balancing. Add Route 53 for global steering.
+8|Azure Front Door|https://azure.microsoft.com/en-us/products/frontdoor|Global HTTP load balancing with health probes and origin failover.
+8|Google Cloud Load Balancing|https://cloud.google.com/load-balancing|Managed global application load balancing and regional network options.
+8|HAProxy|https://www.haproxy.org/|Self-managed L4 and L7 balancing with health checks. Design global failover separately.
+@ log-explorer|Log Explorer|Store, query and investigate operational logs.
+9|Grafana Cloud Logs|https://grafana.com/products/cloud/logs/|Managed Loki with log querying and related Grafana dashboards.
+9|Datadog Log Management|https://www.datadoghq.com/product/log-management/|Central ingestion, search and correlation with other telemetry.
+8|Axiom|https://axiom.co/|Structured event storage and high-cardinality querying.
+8|Better Stack|https://betterstack.com/logs|Hosted log search with integrations and alerting.
+8|Elastic Observability|https://www.elastic.co/observability|Search and correlate logs with a managed or self-operated stack.
+@ network-flow|Network Flow|Analyze network traffic using flow records and related telemetry.
+9|Kentik|https://www.kentik.com/|Flow analytics and traffic visibility across network environments.
+9|ElastiFlow|https://www.elastiflow.com/|Collect and enrich NetFlow, sFlow and IPFIX data.
+8|Plixer Scrutinizer|https://www.plixer.com/|Flow-based network traffic analysis and visibility.
+8|Datadog Network Device Monitoring|https://docs.datadoghq.com/network_monitoring/netflow/|Unified network device telemetry. Review integration with the flows you export.
+7~|AWS VPC Flow Logs|https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html|Capture AWS network flow data. Add a query backend for investigations.
+@ network-interconnect|Network Interconnect|Private physical or virtual connections between sites, clouds and network services.
+9|Equinix Fabric|https://docs.equinix.com/fabric/|Virtual private interconnection across colocation and cloud providers.
+9|Megaport|https://www.megaport.com/|On-demand private connectivity to supported cloud and network providers.
+8|PacketFabric|https://packetfabric.com/|Network-as-a-service with private cloud connectivity.
+8|AWS Direct Connect|https://aws.amazon.com/directconnect/|Dedicated or partner-delivered private AWS connectivity.
+8|Google Cloud Interconnect|https://cloud.google.com/network-connectivity/docs/interconnect|Dedicated and partner paths to Google Cloud networks.
+@ page-shield|Page Shield|Cloudflare's client-side security offering for third-party scripts and browser-side activity.
+= client-side-security
+@ rdp|RDP|Secure remote desktop access without directly publishing an RDP server.
+9|Microsoft Remote Desktop Gateway|https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-plan-access-from-anywhere|Policy-controlled Windows RDP over HTTPS using a self-operated gateway.
+9|Apache Guacamole|https://guacamole.apache.org/|Clientless access to RDP sessions through a browser gateway.
+8|Teleport Windows Desktop Access|https://goteleport.com/docs/enroll-resources/desktop-access/|Identity-aware desktop access and auditing.
+8|Tailscale|https://tailscale.com/kb/1095/secure-rdp-windows|Restrict RDP to a private mesh with device identity.
+8|BeyondTrust Privileged Remote Access|https://www.beyondtrust.com/products/privileged-remote-access|Enterprise remote access with auditing and privileged access controls.
+@ spectrum|Spectrum|Protect and proxy non-HTTP TCP or UDP services.
+9|Akamai IP Accelerator|https://www.akamai.com/products/ip-accelerator|Managed delivery and acceleration for supported IP traffic.
+8|AWS Global Accelerator|https://aws.amazon.com/global-accelerator/|Anycast TCP and UDP acceleration to AWS endpoints with AWS network protections.
+8|Gcore DDoS Protection|https://gcore.com/ddos-protection|Protected network delivery. Confirm the proxy mode for each protocol and port.
+8|F5 Distributed Cloud DDoS Mitigation|https://docs.cloud.f5.com/docs-v2/ddos-and-transit-services/how-tos/network-firewall/l3l4-ddos-mitigation|Protect network services through cloud scrubbing. Confirm routing and proxy needs.
+7~|OVHcloud Anti-DDoS|https://www.ovhcloud.com/en/security/anti-ddos/|Network-layer defense for OVHcloud infrastructure. Moving the origin may be necessary.
+@ spectrum-for-minecraft|Spectrum for Minecraft|Protect Minecraft servers while keeping game traffic reachable.
+9|TCPShield|https://docs.tcpshield.com/premium-features/cloudflare-network|Minecraft-oriented reverse proxy. Use its default network to avoid the optional Cloudflare Spectrum integration.
+9|NeoProtect|https://neoprotect.net/|Minecraft-focused DDoS protection and proxying.
+8|Cosmic Guard|https://cosmicguard.com/|Infrastructure protection and game traffic filtering. Confirm off-network coverage.
+8|Gcore DDoS Protection|https://gcore.com/ddos-protection|Network mitigation for game traffic. Verify protocol filtering and origin setup.
+7~|OVHcloud GAME DDoS Protection|https://www.ovhcloud.com/en/bare-metal/game/|Game traffic protection for supported hosted hardware.
+@ turn-sfu|TURN / SFU|Relay WebRTC traffic and selectively forward real-time media streams.
+9|LiveKit Cloud|https://livekit.io/cloud|Managed media server with WebRTC transport and TURN support.
+8|Daily|https://www.daily.co/|Managed real-time transport, rooms and SDKs. Use its call and media APIs.
+8|Agora RTC|https://www.agora.io/en/products/video-call/|Managed real-time audio and video infrastructure via Agora SDKs.
+8~|Metered TURN|https://www.metered.ca/stun-turn|Managed TURN and STUN. Pair with an SFU for group media forwarding.
+7~|mediasoup and coturn|https://mediasoup.org/|Operate an SFU and pair it with coturn for relay. Bring signaling and capacity management.
+@ waiting-room|Waiting Room|Queue visitors before they reach a site during sudden demand spikes.
+9|Queue-it|https://queue-it.com/|Hosted virtual waiting room with integration options for high-demand events.
+9|CrowdHandler|https://www.crowdhandler.com/|Managed waiting rooms with configurable traffic admission.
+8|Akamai Visitor Prioritization|https://techdocs.akamai.com/cloudlets/docs/what-visitor-prioritization|Traffic admission and queue controls within Akamai delivery.
+8|Queue-Fair|https://queue-fair.com/|Hosted virtual waiting room with multiple integration options.
+7~|AWS Virtual Waiting Room|https://aws.amazon.com/solutions/implementations/virtual-waiting-room-on-aws/|Deployable reference solution. Own integration and operations.

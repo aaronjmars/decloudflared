@@ -1,0 +1,48 @@
+@ registrar|Registrar|Register, transfer and renew domain names.|https://developers.cloudflare.com/registrar/
+9|Porkbun|https://porkbun.com/|Developer-friendly registrar with DNS and domain management.
+9|Spaceship|https://www.spaceship.com/|Registrar with DNS tooling and broad domain selection.
+8|Namecheap|https://www.namecheap.com/domains/|Broad registrar catalog with transfers and DNS management.
+8|Dynadot|https://www.dynadot.com/|Domain registration with bulk portfolio tooling.
+8|Gandi|https://www.gandi.net/en|Registrar with a wide TLD catalog. Compare renewal terms by extension.
+@ cloudflare-tunnel|Cloudflare Tunnel|Publish or privately reach origins using outbound-only connections.|https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/
+9|ngrok|https://ngrok.com/|Managed outbound tunnels for public endpoints with traffic policies.
+9|Tailscale Funnel and Serve|https://tailscale.com/kb/1223/funnel|Public ingress or private access through Tailscale. Check protocol and domain requirements.
+8|Pangolin|https://pangolin.net/|Identity-aware tunneling and reverse proxy with self-hosting.
+8|zrok|https://zrok.io/|Public and private sharing backed by OpenZiti.
+7~|FRP|https://github.com/fatedier/frp|Self-hosted reverse tunnel. Run the public relay and build access policies.
+@ cloudflare-one|Cloudflare One|Consolidated WAN, private access and security service edge.|https://developers.cloudflare.com/cloudflare-one/
+9|Cato SASE Cloud|https://www.catonetworks.com/platform/|Unified SD-WAN, private access and cloud security.
+9|Netskope One|https://www.netskope.com/platform|Combined security service edge and networking capabilities.
+8|Zscaler Zero Trust Exchange|https://www.zscaler.com/platform/zero-trust-exchange|Cloud-delivered security and private access. Map branch connectivity requirements.
+8|Palo Alto Prisma SASE|https://www.paloaltonetworks.com/sase|Managed security service edge and SD-WAN integration.
+8|Fortinet Unified SASE|https://www.fortinet.com/products/sase|Cloud security combined with Fortinet endpoint and network controls.
+@ public-dns|1.1.1.1|Public recursive DNS with encrypted transport options.|https://one.one.one.one/
+9|Quad9|https://quad9.net/|Public encrypted DNS with a security-filtering resolver.
+9|Google Public DNS|https://developers.google.com/speed/public-dns|Global public resolver supporting encrypted DNS clients.
+8|NextDNS|https://nextdns.io/|Hosted encrypted DNS with configurable privacy and filtering policies.
+8|AdGuard DNS|https://adguard-dns.io/|Public and personalized encrypted resolvers with filtering choices.
+8|DNS4EU|https://www.joindns4.eu/|European public recursive DNS with several filtering profiles.
+@ warp|WARP|Consumer client that routes device traffic through a managed encrypted network.|https://developers.cloudflare.com/warp-client/
+9|Mullvad VPN|https://mullvad.net/|Privacy-focused VPN with device apps and WireGuard transport.
+9|Proton VPN|https://protonvpn.com/|Consumer VPN with broad client coverage and privacy features.
+8|IVPN|https://www.ivpn.net/|Consumer VPN with WireGuard and traffic protection options.
+8|Windscribe|https://windscribe.com/|Client apps with managed tunnels and configurable filtering.
+7~|Tailscale Exit Nodes|https://tailscale.com/kb/1103/exit-nodes|Route traffic through a configurable node. Provide or select an exit node.
+@ web-analytics|Web Analytics|Collect page views and site performance with a lightweight web analytics tool.|https://developers.cloudflare.com/web-analytics/
+9|Plausible|https://plausible.io/docs|Lightweight, privacy-oriented web analytics with a simple dashboard.
+9|Fathom Analytics|https://usefathom.com/|Hosted web analytics with simple reporting and conversion events.
+8|Umami|https://umami.is/|Hosted or self-hosted web analytics with event tracking.
+8|Simple Analytics|https://docs.simpleanalytics.com/|Hosted website analytics focused on privacy and ease of use.
+8|Matomo|https://matomo.org/|Feature-rich hosted or self-hosted analytics. Review tracking configuration.
+@ secrets-store|Secrets Store|Keep application secrets encrypted with controlled access and reuse.|https://developers.cloudflare.com/secrets-store/
+9|Doppler|https://www.doppler.com/|Managed developer secrets with environment and deployment integrations.
+9|Infisical|https://infisical.com/|Managed or self-hosted secrets with identity and integration tooling.
+8|AWS Secrets Manager|https://aws.amazon.com/secrets-manager/|Managed secrets, access controls and rotation integrated with AWS.
+8|HashiCorp Vault|https://developer.hashicorp.com/vault/docs/about-vault/what-is-vault|Flexible secrets and dynamic credentials with more operational setup.
+8|Google Secret Manager|https://cloud.google.com/security/products/secret-manager|Managed versioned secrets and Google Cloud identity integration.
+@ zaraz|Zaraz|Manage and send third-party marketing and analytics events from a server-side layer.|https://developers.cloudflare.com/zaraz/
+9|Google Tag Manager Server-Side|https://developers.google.com/tag-platform/tag-manager/server-side|Server-side tag containers with extensive tag support.
+9|Addingwell|https://www.addingwell.com/|Managed service for hosting and operating server-side GTM.
+8|Stape|https://stape.io/helpdesk/documentation/sgtm|Managed server-side tagging infrastructure and connectors.
+8|Tealium EventStream|https://docs.tealium.com/server-side/getting-started/eventstream-api-hub/introduction/|Server-side event routing and enrichment for enterprise data collection.
+8|Segment Connections|https://www.twilio.com/en-us/products/connections|Collect and route events to destinations. Migrate tag logic to its source and destination model.

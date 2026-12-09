@@ -1,0 +1,60 @@
+@ browser-run|Browser Run|Managed headless browsers for browser automation.
+9|Browserbase|https://www.browserbase.com/|Hosted Playwright and CDP sessions with session inspection.
+9|Browserless|https://www.browserless.io/|Managed or self-hosted Chromium with Puppeteer and Playwright support.
+8|Steel|https://steel.dev/|Hosted browser sessions and an open-source deployment option.
+8|Bright Data Browser API|https://brightdata.com/products/scraping-browser|Managed browser sessions for high-volume data collection.
+7~|Apify|https://apify.com/|Runs Playwright in Actors, with an Actor deployment model in place of a browser binding.
+@ pages|Cloudflare Pages|Git-driven frontend deployment with previews and optional server functions.
+9|Netlify|https://www.netlify.com/platform/|Git deploys, previews and serverless functions across several frameworks.
+9|Vercel|https://vercel.com/docs|Preview environments and strong Next.js integration.
+8|AWS Amplify Hosting|https://aws.amazon.com/amplify/hosting/|Git-based hosting and previews for teams already on AWS.
+8|Render Static Sites|https://render.com/docs/static-sites|Git-built static hosting with backend services deployable separately.
+7~|GitHub Pages|https://pages.github.com/|Straightforward static publishing. Dynamic server code needs another host.
+@ containers|Containers|Managed deployment and scaling for containerized services.
+9|Google Cloud Run|https://cloud.google.com/run|Managed container services and jobs with scale-to-zero.
+9|Fly.io Machines|https://fly.io/docs/machines/|Container images on regional microVMs with placement control.
+8|AWS ECS on Fargate|https://aws.amazon.com/fargate/|Managed container compute with AWS networking and orchestration setup.
+8|Azure Container Apps|https://azure.microsoft.com/en-us/products/container-apps|Managed scaling, revisions and container jobs.
+8|Northflank|https://northflank.com/|Container deployment, jobs and managed add-ons in one platform.
+@ durable-objects|Durable Objects|Stateful compute keyed by object identity, with serialized access and durable state.
+9|Restate|https://docs.restate.dev/|Durable virtual objects and keyed execution. State and deployment APIs differ.
+8|Rivet Actors|https://rivet.dev/|Stateful actors suited to realtime and long-lived sessions.
+8|Microsoft Orleans|https://learn.microsoft.com/en-us/dotnet/orleans/overview|Virtual actors with pluggable persistence. Operate a .NET cluster or choose a host.
+8|Akka|https://akka.io/|Stateful entity and actor primitives with persistence. Requires an Akka application.
+7~|Dapr Actors|https://docs.dapr.io/developing-applications/building-blocks/actors/actors-overview/|Keyed, turn-based actors. Bring a state store and run the Dapr runtime.
+@ email-service|Email Service|Transactional email with programmatic sending and inbound processing.
+9|Postmark|https://postmarkapp.com/|Transactional sending and inbound email parsing with webhooks.
+9|Resend|https://resend.com/docs|Developer-oriented sending APIs and inbound email events.
+8|Mailgun|https://www.mailgun.com/|Sending APIs and inbound routing rules.
+8|Twilio SendGrid|https://www.twilio.com/en-us/sendgrid/email-api|Transactional sending with Inbound Parse for receiving.
+8|Amazon SES|https://aws.amazon.com/ses/|AWS sending and supported-region receiving with composable receipt actions.
+@ sandboxes|Sandboxes|Disposable isolated compute for running untrusted or generated code.
+9|E2B|https://e2b.dev/|Managed microVM sandboxes with SDKs for code and filesystem access.
+9|Modal Sandboxes|https://modal.com/docs/guide/sandboxes|Programmable isolated execution with image and compute controls.
+8|Daytona|https://www.daytona.io/|API-provisioned workspaces with filesystem and process control.
+8|Vercel Sandbox|https://vercel.com/docs/vercel-sandbox|On-demand microVM execution with a developer-facing SDK.
+8|Northflank Sandboxes|https://northflank.com/docs/v1/application/sandboxes/quickstart|Programmable isolated workloads with a broader deployment platform.
+@ workers|Workers|Serverless request handlers deployed at or near the network edge.
+9|Deno Deploy|https://deno.com/deploy|Managed JavaScript and TypeScript deployment with web-standard APIs.
+9|Fastly Compute|https://www.fastly.com/products/edge-compute|Request-driven edge execution based on WebAssembly.
+8|Netlify Edge Functions|https://docs.netlify.com/build/edge-functions/overview/|Deno-based edge request handlers integrated into Netlify deploys.
+8|Akamai EdgeWorkers|https://techdocs.akamai.com/edgeworkers/docs/welcome-to-edgeworkers|JavaScript request handling integrated with Akamai delivery.
+7~|AWS Lambda@Edge|https://aws.amazon.com/lambda/edge/|CloudFront event handlers. Deployment and supported runtimes differ.
+@ workers-for-platforms|Workers for Platforms|A platform API for deploying and isolating code supplied by customers.
+8~|Deno Deploy|https://deno.com/deploy|Managed JavaScript hosting that a platform can provision. Build tenant routing and limits.
+8~|Vercel for Platforms|https://vercel.com/platforms|Multi-tenant hosting and domain automation. Validate whether isolation matches the code ingestion model.
+7~|Extism|https://extism.org/|Embed isolated WebAssembly plugins. Build hosting, quotas and customer deploys.
+7~|E2B|https://e2b.dev/|Provision isolated customer code execution. Add persistent request routing.
+7~|Fly.io Machines|https://fly.io/docs/machines/|API-provisioned per-tenant microVMs. Build dispatch and handle image lifecycle.
+@ workers-observability|Workers Observability|Logs, traces and metrics for applications and serverless workloads.
+9|Honeycomb|https://www.honeycomb.io/|OpenTelemetry-based tracing and high-cardinality exploration.
+9|Datadog Serverless Monitoring|https://www.datadoghq.com/product/serverless-monitoring/|Unified serverless telemetry for supported runtimes.
+8|Grafana Cloud|https://grafana.com/products/cloud/|Managed metrics, logs and traces with OpenTelemetry ingestion.
+8|Axiom|https://axiom.co/|Event and log analytics with high-cardinality queries.
+8|New Relic|https://newrelic.com/info/observability-platform|Application telemetry and distributed tracing across supported platforms.
+@ workflows|Workflows|Durable multi-step execution with persisted state, retries and recovery.
+9|Temporal|https://temporal.io/|Durable workflows with replay, timers and multi-language SDKs.
+9|Inngest|https://www.inngest.com/|Event-driven durable functions with retries and concurrency controls.
+8|Trigger.dev|https://trigger.dev/|TypeScript tasks with retries, scheduling and run visibility.
+8|AWS Step Functions|https://aws.amazon.com/step-functions/|Managed state machines with deep AWS service integration.
+8|Google Cloud Workflows|https://cloud.google.com/workflows|Declarative service orchestration with connectors and retry policies.

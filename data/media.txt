@@ -1,0 +1,18 @@
+@ images|Images|Store, transform and deliver images at scale.
+9|ImageKit|https://imagekit.io/|Image transformations, optimization, delivery and media storage.
+9|Cloudinary|https://cloudinary.com/|Managed asset storage, transformation and delivery with extensive media tooling.
+8|imgix|https://www.imgix.com/|URL-driven transformations and optimization connected to existing origins.
+8|bunny.net Optimizer|https://bunny.net/optimizer/|CDN image optimization paired with Bunny storage or an existing origin.
+7~|imgproxy|https://imgproxy.net/|Self-hosted transformation engine. Bring storage and delivery infrastructure.
+@ realtime|RealtimeKit|SDKs and infrastructure for embedding live voice and video in applications.
+9|LiveKit Cloud|https://livekit.io/cloud|Managed real-time rooms and SDKs with an open-source server option.
+9|Daily|https://www.daily.co/|Video and audio APIs with embeddable experiences.
+8|Agora RTC|https://www.agora.io/en/products/video-call/|Real-time voice and video with client SDKs.
+8|Vonage Video API|https://developer.vonage.com/en/video/overview|Video sessions, recording and integration SDKs.
+8|Twilio Video|https://www.twilio.com/en-us/video|Programmable video rooms and SDKs. Compare platform and recording requirements.
+@ stream|Stream|Managed video ingest, encoding, playback and live streaming.
+9|Mux Video|https://www.mux.com/video|Managed encoding, playback, live streaming and video analytics.
+9|Bunny Stream|https://bunny.net/stream/|Encoding, hosting and playback integrated with Bunny CDN.
+8|api.video|https://api.video/|API-based video hosting, encoding and livestreaming.
+8~|AWS IVS|https://aws.amazon.com/ivs/|Managed low-latency live video. Use other services for a full on-demand library.
+7~|Bitmovin Encoding|https://developer.bitmovin.com/encoding/docs/documentation|Managed encoding with companion player tooling. Bring storage and distribution.

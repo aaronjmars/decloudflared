@@ -1,0 +1,36 @@
+@ agents|Agents|Framework for building stateful AI applications with tools and durable sessions.
+9|LangGraph|https://docs.langchain.com/oss/python/langgraph/overview|Graph-based agent execution with persistence and human-in-the-loop controls.
+9|Mastra|https://mastra.ai/|TypeScript agents, workflows and memory for a similar developer audience.
+8|Google Agent Development Kit|https://google.github.io/adk-docs/|Agent framework with tools, sessions and multi-agent composition.
+8|OpenAI Agents SDK|https://openai.github.io/openai-agents-python/|Agents, tool execution, handoffs and tracing. Choose hosting and durable state separately.
+7|Pydantic AI|https://ai.pydantic.dev/|Typed Python agent framework with tools and multiple model providers.
+@ ai-gateway|AI Gateway|Model API proxy for routing, controls, usage tracking and telemetry.
+9|Portkey|https://portkey.ai/|Model routing, observability and gateway controls from one service.
+9|LiteLLM Proxy|https://docs.litellm.ai/docs/simple_proxy|Self-hostable multi-provider gateway with budgets and routing controls.
+8|Helicone|https://www.helicone.ai/|LLM gateway and request observability with cost tracking.
+8|OpenRouter|https://openrouter.ai/docs|Unified model API and routing. Validate enterprise logging and policy requirements.
+8|Kong AI Gateway|https://konghq.com/products/kong-ai-gateway|AI traffic policies and provider mediation in an API-gateway stack.
+@ ai-search|AI Search|Managed document ingestion, retrieval and generation for knowledge-grounded apps.
+9|Amazon Bedrock Knowledge Bases|https://aws.amazon.com/bedrock/knowledge-bases/|Managed retrieval and generation with AWS integrations.
+9|Vertex AI Search|https://cloud.google.com/generative-ai-app-builder/docs/enterprise-search-introduction|Managed ingestion and semantic search for enterprise data.
+8|Azure AI Search|https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search|Managed indexing and hybrid retrieval. Application generation can run separately.
+8|Pinecone Assistant|https://docs.pinecone.io/guides/assistant/overview|Managed document retrieval and grounded answers via API.
+8|OpenAI File Search|https://platform.openai.com/docs/guides/tools-file-search|Hosted document retrieval inside the Responses API.
+@ vectorize|Vectorize|Managed vector indexing and similarity search.
+9|Pinecone|https://www.pinecone.io/|Managed vector indexing with filtering and a dedicated retrieval API.
+9|Qdrant Cloud|https://qdrant.tech/cloud/|Managed vector search with filtering and an open-source engine.
+8|Weaviate Cloud|https://docs.weaviate.io/cloud|Managed vector database with hybrid retrieval.
+8|Zilliz Cloud|https://zilliz.com/cloud|Managed Milvus for vector-scale workloads.
+8|Supabase pgvector|https://supabase.com/docs/guides/database/extensions/pgvector|Vector search alongside relational data in Postgres.
+@ web3|Web3|Managed RPC endpoints and blockchain infrastructure.
+9|Alchemy|https://www.alchemy.com/|Managed RPC with indexed APIs and tooling across supported chains.
+9|QuickNode|https://www.quicknode.com/|Multi-chain RPC with infrastructure add-ons and streaming.
+8|Infura|https://www.infura.io/|Managed Web3 endpoints with Ethereum ecosystem integration.
+8|Chainstack|https://chainstack.com/|Managed shared and dedicated node endpoints.
+8|Ankr RPC|https://www.ankr.com/rpc/|Hosted RPC across supported chains. Compare method coverage and quotas.
+@ workers-ai|Workers AI|API inference for hosted models without running model infrastructure.
+9|Together AI|https://www.together.ai/|Managed inference across open-weight models and dedicated deployments.
+9|Fireworks AI|https://fireworks.ai/|Hosted inference with model serving and customization options.
+8|GroqCloud|https://console.groq.com/docs/overview|Managed inference for its supported model catalog.
+8|Hugging Face Inference Providers|https://huggingface.co/docs/inference-providers/index|Unified API for models hosted by participating inference providers.
+8|AWS Bedrock|https://aws.amazon.com/bedrock/|Managed inference with AWS identity and governance. Model and region coverage varies.
